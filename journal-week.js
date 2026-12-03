@@ -4,16 +4,28 @@
   const n=x=>String(x).padStart(2,'0');
   return date.getFullYear()+'-'+n(date.getMonth()+1)+'-'+n(date.getDate());
  }
+ function entries(day){
+  if(!Array.isArray(day.checkins))return [day];
+  const saved=day.checkins.filter(e=>e&&typeof e==='object'&&!Array.isArray(e));
+  return saved.length?saved:[day];
+ }
+ function time(entry){return typeof entry.time==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(entry.time)?entry.time:'';}
  function report(data, now){
   const end=key(now), weekStart=new Date(now);
   weekStart.setDate(weekStart.getDate()-6);
   const start=key(weekStart), inWeek=day=>typeof day==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(day)&&start<=day&&day<=end;
   const lines=[];
   const days=(Array.isArray(data.days)?data.days:[]).filter(d=>d&&inWeek(d.date));
+  const measurements=new Map();
   for(const d of days){
-   const text=typeof d.notes==='string'?d.notes.trim():'';
-   const hasEnergy=typeof d.energy==='number'&&Number.isFinite(d.energy)&&d.energy>=0&&d.energy<=10;
-   if(text||hasEnergy)lines.push({day:d.date,text,energy:hasEnergy?d.energy:null,kind:'Diario'});
+   const saved=entries(d);
+   for(const e of saved.slice().reverse()){
+    const text=typeof e.notes==='string'?e.notes.trim():'';
+    const hasEnergy=typeof e.energy==='number'&&Number.isFinite(e.energy)&&e.energy>=0&&e.energy<=10;
+    if(text||hasEnergy)lines.push({day:d.date,time:time(e),text,energy:hasEnergy?e.energy:null,kind:'Diario'});
+   }
+   const energy=saved.at(-1).energy;
+   if(typeof energy==='number'&&Number.isFinite(energy)&&energy>=0&&energy<=10)measurements.set(d.date,energy);
   }
   for(const t of Array.isArray(data.thoughts)?data.thoughts:[]){
    if(!t||typeof t.text!=='string'||!t.text.trim()||typeof t.createdAt!=='string')continue;
@@ -22,8 +34,6 @@
    const day=key(at);
    if(inWeek(day))lines.push({day,text:t.text.trim(),energy:null,kind:'Nota rapida'});
   }
-  const measurements=new Map();
-  for(const entry of lines) if(entry.energy!==null)measurements.set(entry.day,entry.energy);
   const energies=[...measurements.values()];
   const checkIns=energies.length;
   const lower=energies.filter(n=>n<=5).length;
@@ -32,7 +42,7 @@
  function recall(data){
   const validDate=day=>typeof day==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(day);
   const validText=text=>typeof text==='string'&&text.trim();
-  const diary=(Array.isArray(data.days)?data.days:[]).filter(n=>n&&validDate(n.date)&&validText(n.notes)).map(n=>({ms:new Date(n.date+'T00:00:00').getTime(),text:n.notes.trim(),where:'Diario'}));
+  const diary=(Array.isArray(data.days)?data.days:[]).filter(n=>n&&validDate(n.date)).flatMap(d=>entries(d).slice().reverse().filter(e=>validText(e.notes)).map(e=>({ms:new Date(d.date+'T'+(time(e)||'00:00')+':00').getTime(),text:e.notes.trim(),where:'Diario'})));
   const thoughts=(Array.isArray(data.thoughts)?data.thoughts:[]).filter(n=>n&&typeof n.createdAt==='string'&&validText(n.text)).map(n=>({ms:new Date(n.createdAt).getTime(),text:n.text.trim(),where:'Pensieri'}));
   const latest=[...diary,...thoughts].filter(n=>Number.isFinite(n.ms)).sort((a,b)=>b.ms-a.ms)[0];
   if(!latest)return 'Non trovo ancora note nel Diario o nei Pensieri.';
@@ -70,7 +80,7 @@
  get('journalWeekOpen').addEventListener('click',()=>{
   const {days,checkIns,lower,sources}=report(state,new Date());
   const text=!sources.length?'Non trovo note o registrazioni di energia negli ultimi 7 giorni. Scrivi una nota nel Diario e riprova.':days===1?'Ho ritrovato appunti di una sola giornata. È troppo presto per individuare una ricorrenza.':'Ho ritrovato appunti in '+days+' giorni diversi.'+(checkIns?' Hai indicato l’energia in '+checkIns+(checkIns===1?' giorno.':' giorni.'):'')+' Puoi rileggere le fonti qui sotto: non deduco come stavi dal solo testo.';
-  const pattern=checkIns>=3&&lower>=2?' Hai segnato energia a 5/10 o meno in '+lower+' giorni su '+checkIns+'. Nei prossimi giorni potresti annotare cosa ti ha fatto recuperare un po’ di energia.':'';
+  const pattern=checkIns>=3&&lower>=2?' L’ultimo check-in segnava energia a 5/10 o meno in '+lower+' giorni su '+checkIns+'. Nei prossimi giorni potresti annotare cosa ti ha fatto recuperare un po’ di energia.':'';
   get('journalWeekSummary').textContent=text+pattern;
   const list=get('journalWeekSources');
   list.replaceChildren();
@@ -80,7 +90,7 @@
    const d=new Date(row.day+'T12:00:00');
    const title=document.createElement('strong');
    const label=Number.isFinite(d.getTime())?format.format(d):row.day;
-   title.textContent=label+' · '+row.kind+(row.energy!==null?' · Energia '+row.energy+'/10':'');
+   title.textContent=label+(row.time?' · '+row.time:'')+' · '+row.kind+(row.energy!==null?' · Energia '+row.energy+'/10':'');
    li.append(title);
    if(row.text){const p=document.createElement('p');p.style.overflowWrap='anywhere';p.style.whiteSpace='pre-wrap';p.textContent=row.text;li.append(p);}
    list.append(li);
