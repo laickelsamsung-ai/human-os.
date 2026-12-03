@@ -814,6 +814,23 @@ body:has(#userProfile:not(.hidden)) .account-trigger::before{content:"";display:
  function clear(){imageData='';input.value='';camera.value='';preview.removeAttribute('src');preview.classList.add('hidden');$('profileText').value=''}$('profileClear').onclick=()=>{clear();resetCompose();$('profileStatus').textContent='Bozza cancellata.'};
  $('profilePublish').onclick=()=>{const text=$('profileText').value.trim();if(!text&&!imageData){$('profileStatus').textContent='Scrivi una frase o scegli una foto.';return}const post={id:crypto.randomUUID?.()||String(Date.now()),date:today(),text,photo:imageData};state.piazzaPosts.push(post);try{persist();clear();resetCompose();$('profileStatus').textContent='Post pubblicato nella tua Piazza locale.';drawPiazza();renderProfile()}catch(err){state.piazzaPosts.pop();$('profileStatus').textContent='Spazio sul dispositivo insufficiente. Prova una foto più piccola.'}};
  $('userProfile').querySelector('.profile-filters').onclick=e=>{const button=e.target.closest('[data-profile-filter]');if(!button)return;filter=button.dataset.profileFilter;section.querySelectorAll('[data-profile-filter]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button))});renderProfile()};
+ const postDetail=document.createElement('dialog');
+ postDetail.id='profilePostDetail';postDetail.setAttribute('aria-labelledby','profilePostDetailTitle');
+ postDetail.innerHTML='<div class="profile-detail-header"><div><h2 id="profilePostDetailTitle">Post del Profilo</h2><small id="profilePostDetailDate"></small></div><button id="profilePostDetailClose" class="secondary" type="button" aria-label="Chiudi post">×</button></div><div class="profile-detail-scroll" id="profilePostDetailContent"></div>';
+ document.body.append(postDetail);
+ const detailContent=$('profilePostDetailContent'),closeDetail=$('profilePostDetailClose');
+ let detailOpener=null;
+ closeDetail.onclick=()=>postDetail.close();
+ postDetail.addEventListener('click',e=>{if(e.target===postDetail){const r=postDetail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)postDetail.close()}});
+ postDetail.addEventListener('close',()=>{detailContent.replaceChildren();if(detailOpener?.isConnected)detailOpener.focus({preventScroll:true});detailOpener=null});
+ function openPostDetail(post,trigger){
+  if(postDetail.open)return;
+  detailOpener=trigger;
+  detailContent.replaceChildren();$('profilePostDetailDate').textContent=post.date||'';
+  if(post.photo){const img=document.createElement('img');img.src=post.photo;img.alt='Foto del post';detailContent.append(img)}
+  if(post.text){const text=document.createElement('p');text.textContent=post.text;detailContent.append(text)}
+  postDetail.showModal();detailContent.scrollTop=0;closeDetail.focus({preventScroll:true});
+ }
  const muralResize=typeof ResizeObserver==='function'?new ResizeObserver(records=>{
   for(const {target} of records){
    const h=Math.ceil(target.getBoundingClientRect().height);
@@ -830,10 +847,10 @@ body:has(#userProfile:not(.hidden)) .account-trigger::before{content:"";display:
   const posts=[...(state.piazzaPosts||[])].reverse().filter(p=>filter==='all'||(filter==='photo'?!!p.photo:!!p.text));
   if(!posts.length){const empty=document.createElement('p');empty.className='profile-empty';empty.textContent='Nessun post in questa sezione.';target.append(empty);return}
   posts.forEach(post=>{
-   const article=document.createElement('article'), body=document.createElement('div'), content=document.createElement('div'), footer=document.createElement('div');
-   article.className='profile-post';body.className='profile-tile-body';content.className='profile-tile-content';footer.className='profile-tile-footer';
+   const article=document.createElement('article'), body=document.createElement('div'), content=document.createElement('button'), footer=document.createElement('div');
+   article.className='profile-post';body.className='profile-tile-body';content.className='profile-tile-content';footer.className='profile-tile-footer';content.type='button';content.setAttribute('aria-haspopup','dialog');content.setAttribute('aria-label',post.text?'Apri post: '+String(post.text).slice(0,90):'Apri foto del post'+(post.date?' del '+post.date:''));content.onclick=()=>openPostDetail(post,content);
    if(post.photo){article.classList.add('profile-post--photo');const img=document.createElement('img');img.src=post.photo;img.alt='Foto del post';img.loading='lazy';content.append(img)}
-   if(post.text){const text=document.createElement('p');text.textContent=post.text;content.append(text)}
+   if(post.text){const text=document.createElement('span');text.className='profile-tile-text';text.textContent=post.text;content.append(text)}
    const date=document.createElement('small');date.textContent=post.date||'';
    const menu=document.createElement('details'), summary=document.createElement('summary'), del=document.createElement('button');
    menu.className='profile-tile-menu';summary.textContent='•••';summary.setAttribute('aria-label','Opzioni del post');
@@ -870,10 +887,11 @@ body:has(#userProfile:not(.hidden)) .account-trigger::before{content:"";display:
 #userProfile #profilePosts.profile-masonry{grid-auto-rows:1px}
 #userProfile #profilePosts .profile-post{min-width:0;margin:0;padding:0;align-self:start}
 #userProfile #profilePosts .profile-tile-body{padding-bottom:10px;display:flow-root}
-#userProfile #profilePosts .profile-tile-content{min-width:0;overflow:hidden;border-radius:16px;background:var(--bubble)}
+#userProfile #profilePosts .profile-tile-content{display:block;width:100%;min-width:0;margin:0;padding:0;border:0;box-shadow:none;overflow:hidden;border-radius:16px;background:var(--bubble);color:var(--fg);text-align:left;font-weight:inherit;line-height:inherit}
+#userProfile #profilePosts .profile-tile-content:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 #userProfile #profilePosts .profile-post--photo .profile-tile-content{background:var(--surface2)}
-#userProfile #profilePosts .profile-tile-content p{margin:0;padding:12px;font-size:clamp(14px,3.8vw,16px);line-height:1.42;white-space:pre-wrap;overflow-wrap:anywhere}
-#userProfile #profilePosts .profile-post--photo .profile-tile-content p{padding:9px 10px 10px;background:var(--surface)}
+#userProfile #profilePosts .profile-tile-content .profile-tile-text{display:block;margin:0;padding:12px;font-size:clamp(14px,3.8vw,16px);line-height:1.42;white-space:pre-wrap;overflow-wrap:anywhere}
+#userProfile #profilePosts .profile-post--photo .profile-tile-content .profile-tile-text{padding:9px 10px 10px;background:var(--surface)}
 #userProfile #profilePosts .profile-post img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:0;margin:0}
 #userProfile #profilePosts .profile-tile-footer{display:flex;align-items:flex-start;justify-content:space-between;gap:4px;padding:1px 3px 0}
 #userProfile #profilePosts .profile-tile-footer small{color:var(--muted);font-size:11px;padding-top:10px}
@@ -883,4 +901,16 @@ body:has(#userProfile:not(.hidden)) .account-trigger::before{content:"";display:
 #userProfile #profilePosts .profile-tile-menu button{display:block;margin-left:auto;padding:6px 10px;min-height:44px;font-size:12px}
 #userProfile #profilePosts .profile-empty{grid-column:1/-1;color:var(--muted)}
 @media(max-width:309px){#userProfile #profilePosts{grid-template-columns:minmax(0,1fr)}}
+#profilePostDetail{padding:0;margin:auto;width:min(760px,calc(100vw - 24px));max-width:none;max-height:calc(100vh - 26px);max-height:calc(100dvh - 26px);border:1px solid var(--line);border-radius:24px;background:var(--surface);color:var(--fg);overflow:hidden}
+#profilePostDetail[open]{display:flex;flex-direction:column}
+#profilePostDetail::backdrop{background:rgba(6,9,16,.72)}
+body:has(#profilePostDetail[open]){overflow:hidden}
+#profilePostDetail .profile-detail-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--surface);flex:none;margin:0}
+#profilePostDetail .profile-detail-header h2{margin:0;font-size:19px;color:var(--fg)}
+#profilePostDetail .profile-detail-header small{color:var(--muted)}
+#profilePostDetailClose{width:44px;height:44px;padding:0;border-radius:50%;font-size:26px;line-height:1;flex:0 0 44px}
+#profilePostDetail .profile-detail-scroll{min-height:0;overflow:auto;overscroll-behavior:contain}
+#profilePostDetail .profile-detail-scroll img{display:block;width:100%;height:auto;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);object-fit:contain;background:var(--surface2)}
+#profilePostDetail .profile-detail-scroll p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;margin:0;padding:15px 16px}
+
 </style><style>#weekCountdown{display:grid;gap:8px;margin:12px 0 17px;padding:19px 15px;border-radius:18px;background:linear-gradient(135deg,var(--surface2),color-mix(in srgb,var(--accent) 16%,var(--surface)));text-align:center;border:1px solid var(--line)}#weekCountdown strong{display:block;color:var(--accent);font-size:clamp(25px,7vw,39px);font-variant-numeric:tabular-nums;letter-spacing:.05em;white-space:nowrap}#weekCountdown .week-timer-label{font-size:11px;letter-spacing:.1em;font-weight:800}#weekCountdown .week-timer-units{font-size:11px}#weekCountdown .week-timer-track{height:5px;background:var(--line);border-radius:10px;overflow:hidden}#weekCountdown .week-timer-track i{display:block;height:100%;background:var(--accent);transition:width 1s linear}#weekCountdown.ready{border-color:var(--accent)}</style><dialog id="journalWeekDialog" class="card" aria-labelledby="journalWeekTitle" style="box-sizing:border-box;width:min(94vw,560px);max-height:80vh;overflow:auto;background:var(--surface);color:var(--fg);margin:auto"><h2 id="journalWeekTitle">Gli ultimi 7 giorni</h2><p id="journalWeekSummary"></p><ul id="journalWeekSources"></ul><form method="dialog"><button class="secondary" autofocus>Chiudi riepilogo</button></form></dialog><script src="./journal-week.js"></script><script src="./bagliore-local.js"></script><script src="./bagliore-studi.js"></script></body></html>
