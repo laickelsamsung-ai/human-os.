@@ -825,7 +825,7 @@ body:has(#userProfile:not(.hidden)) .account-trigger::before{content:"";display:
   if(!postDetail.open||postDetail.classList.contains('profile-detail-closing'))return;
   if(detailReducedMotion.matches){postDetail.close();return}
   postDetail.classList.add('profile-detail-closing');
-  detailCloseTimer=setTimeout(()=>{if(postDetail.open)postDetail.close()},235);
+  detailCloseTimer=setTimeout(()=>{if(postDetail.open)postDetail.close()},385);
  }
  closeDetail.onclick=requestClosePostDetail;
  postDetail.addEventListener('cancel',e=>{e.preventDefault();requestClosePostDetail()});
@@ -921,19 +921,22 @@ body:has(#profilePostDetail[open]){overflow:hidden}
 #profilePostDetail .profile-detail-scroll{min-height:0;overflow:auto;overscroll-behavior:contain}
 #profilePostDetail .profile-detail-scroll img{display:block;width:100%;height:auto;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);object-fit:contain;background:var(--surface2)}
 #profilePostDetail .profile-detail-scroll p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;margin:0;padding:15px 16px}
-#profilePostDetail[open]{transform-origin:50% 56%;animation:profile-detail-in 260ms cubic-bezier(.18,.72,.24,1) both}
+#profilePostDetail[open]{transform-origin:50% 56%;animation:profile-detail-in 560ms cubic-bezier(.18,.66,.24,1) both}
 #profilePostDetail[open] .profile-detail-header{position:relative}
-#profilePostDetail[open] .profile-detail-header::after{content:"";position:absolute;inset:auto 12% -1px;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent) 78%,#a7c7ff),transparent);animation:profile-detail-halo 620ms ease-out both}
-#profilePostDetail[open]::backdrop{animation:profile-detail-backdrop-in 210ms ease-out both}
-#profilePostDetail[open].profile-detail-closing{animation:profile-detail-out 175ms cubic-bezier(.38,0,.7,.42) both}
+#profilePostDetail[open] .profile-detail-header::after{content:"";position:absolute;inset:auto 11% -1px;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent) 78%,#a7c7ff),transparent);animation:profile-detail-halo 960ms cubic-bezier(.22,.62,.25,1) both}
+#profilePostDetail[open]::backdrop{animation:profile-detail-backdrop-in 430ms ease-out both}
+#profilePostDetail[open].profile-detail-closing{animation:profile-detail-out 295ms cubic-bezier(.38,0,.7,.42) both}
 #profilePostDetail[open].profile-detail-closing .profile-detail-header::after{display:none}
-#profilePostDetail[open].profile-detail-closing::backdrop{animation:profile-detail-backdrop-out 175ms ease-in both}
-@keyframes profile-detail-in{from{opacity:0;transform:translateY(12px) scale(.964);box-shadow:0 0 0 transparent}48%{box-shadow:0 0 45px color-mix(in srgb,var(--accent) 26%,transparent)}to{opacity:1;transform:none;box-shadow:0 14px 44px rgba(8,12,22,.24)}}
+#profilePostDetail[open].profile-detail-closing::backdrop{animation:profile-detail-backdrop-out 295ms ease-in both}
+@keyframes profile-detail-in{from{opacity:0;transform:translateY(13px) scale(.968);box-shadow:0 0 0 transparent}28%{opacity:.79;box-shadow:0 0 49px color-mix(in srgb,var(--accent) 30%,transparent)}56%{opacity:1}to{opacity:1;transform:none;box-shadow:0 14px 44px rgba(8,12,22,.24)}}
 @keyframes profile-detail-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(8px) scale(.977)}}
-@keyframes profile-detail-halo{from{opacity:0;transform:scaleX(.4)}35%{opacity:.78}to{opacity:0;transform:scaleX(1)}}
+@keyframes profile-detail-halo{from{opacity:0;transform:scaleX(.13)}21%{opacity:.86}59%{opacity:.55}to{opacity:0;transform:scaleX(1)}}
 @keyframes profile-detail-backdrop-in{from{opacity:0}to{opacity:1}}
 @keyframes profile-detail-backdrop-out{from{opacity:1}to{opacity:0}}
-@media(prefers-reduced-motion:reduce){#profilePostDetail[open],#profilePostDetail[open]::backdrop,#profilePostDetail[open] .profile-detail-header::after{animation:none!important}}
+#profilePostDetail[open] .profile-detail-scroll{animation:profile-detail-content-in 570ms cubic-bezier(.25,.55,.3,1) 65ms both}
+#profilePostDetail[open].profile-detail-closing .profile-detail-scroll{animation:none}
+@keyframes profile-detail-content-in{from{opacity:.1}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#profilePostDetail[open],#profilePostDetail[open]::backdrop,#profilePostDetail[open] .profile-detail-header::after,#profilePostDetail[open] .profile-detail-scroll{animation:none!important}}
 
 
 </style><style>#weekCountdown{display:grid;gap:8px;margin:12px 0 17px;padding:19px 15px;border-radius:18px;background:linear-gradient(135deg,var(--surface2),color-mix(in srgb,var(--accent) 16%,var(--surface)));text-align:center;border:1px solid var(--line)}#weekCountdown strong{display:block;color:var(--accent);font-size:clamp(25px,7vw,39px);font-variant-numeric:tabular-nums;letter-spacing:.05em;white-space:nowrap}#weekCountdown .week-timer-label{font-size:11px;letter-spacing:.1em;font-weight:800}#weekCountdown .week-timer-units{font-size:11px}#weekCountdown .week-timer-track{height:5px;background:var(--line);border-radius:10px;overflow:hidden}#weekCountdown .week-timer-track i{display:block;height:100%;background:var(--accent);transition:width 1s linear}#weekCountdown.ready{border-color:var(--accent)}</style><dialog id="journalWeekDialog" class="card" aria-labelledby="journalWeekTitle" style="box-sizing:border-box;width:min(94vw,560px);max-height:80vh;overflow:auto;background:var(--surface);color:var(--fg);margin:auto"><h2 id="journalWeekTitle">Gli ultimi 7 giorni</h2><p id="journalWeekSummary"></p><ul id="journalWeekSources"></ul><form method="dialog"><button class="secondary" autofocus>Chiudi riepilogo</button></form></dialog><script src="./journal-week.js"></script><script src="./bagliore-local.js"></script><script src="./bagliore-studi.js"></script></body></html>
