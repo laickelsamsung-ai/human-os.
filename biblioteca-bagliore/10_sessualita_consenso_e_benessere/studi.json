@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Sessualità, consenso e benessere",
+  "ambito": "spazio_privato_editoriale",
+  "studi": [
+    {
+      "id": "10-01",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Prevalence of masturbation and associated factors in a British national probability survey",
+      "anno": 2008,
+      "tipo": "Indagine trasversale su campione probabilistico",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17333329/",
+      "evidenza": "I comportamenti riferiti variavano con fattori demografici e aspetti della vita sessuale; le associazioni non erano uniformi.",
+      "limite": "Dati britannici di una rilevazione storica, autoriferiti; nessuna frequenza ideale o inferenza causale.",
+      "uso": "Non fissare obiettivi numerici: consentire di riflettere, solo se richiesto, su comfort e autonomia."
+    },
+    {
+      "id": "10-02",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Relationship between Solitary Masturbation and Sexual Satisfaction",
+      "anno": 2024,
+      "tipo": "Revisione sistematica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38255122/",
+      "evidenza": "La relazione tra masturbazione solitaria e soddisfazione sessuale non era uniforme fra gli studi e i gruppi esaminati.",
+      "limite": "Eterogeneità nelle misure e dati in prevalenza osservazionali; la direzione dell’associazione non dimostra una causa.",
+      "uso": "Non interpretare automaticamente una frequenza alta o bassa come benessere o problema."
+    },
+    {
+      "id": "10-03",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Development and Validation of a Brief Measure of Sexual Wellbeing for Population Surveys: The Natsal Sexual Wellbeing Measure (Natsal-SW)",
+      "anno": 2025,
+      "tipo": "Studio di sviluppo e validazione psicometrica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38127808/",
+      "evidenza": "Gli autori hanno sviluppato una misura breve di benessere sessuale basata su più dimensioni, fra cui sicurezza, rispetto e autodeterminazione.",
+      "limite": "Misura sperimentata per indagini di popolazione; non è un’auto-diagnosi e non è validata come punteggio di HUMAN OS.",
+      "uso": "Ispirare una scheda facoltativa su sicurezza e rispetto senza riusare i punteggi per classificare le persone."
+    },
+    {
+      "id": "10-04",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Sexual function in Britain: findings from the third National Survey of Sexual Attitudes and Lifestyles (Natsal-3)",
+      "anno": 2013,
+      "tipo": "Indagine trasversale su campione probabilistico",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24286787/",
+      "evidenza": "Gli indicatori di funzione sessuale erano associati a fattori di salute e relazionali, non a una singola caratteristica.",
+      "limite": "Il campione britannico includeva età 16–74; le risposte erano autoriferite e i punteggi non sono percentili clinici trasferibili.",
+      "uso": "Non dedurre una difficoltà da un solo dato. Se c’è disagio, suggerire la possibilità di un confronto professionale."
+    },
+    {
+      "id": "10-05",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Dimensions of couples’ sexual communication, relationship satisfaction, and sexual satisfaction",
+      "anno": 2022,
+      "tipo": "Metanalisi di associazioni osservazionali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34968095/",
+      "evidenza": "La qualità della comunicazione era associata alla soddisfazione più fortemente della sola frequenza con cui se ne parlava.",
+      "limite": "L’associazione non dimostra causalità; misure e contesti culturali variavano.",
+      "uso": "Su richiesta, offrire una sola domanda non pressante sui propri desideri o confini."
+    },
+    {
+      "id": "10-06",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Couples’ Sexual Communication and Dimensions of Sexual Function",
+      "anno": 2019,
+      "tipo": "Metanalisi di associazioni osservazionali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30777780/",
+      "evidenza": "Una migliore comunicazione sessuale era associata a diversi aspetti della funzione sessuale nelle coppie studiate.",
+      "limite": "Le associazioni variavano tra aspetti e gruppi. Non dimostrano che parlare di più risolva una difficoltà.",
+      "uso": "Tenere distinti comunicazione, benessere e funzione; non ricavare uno dall’altro in un punteggio."
+    },
+    {
+      "id": "10-07",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "The Complexities of Sexual Consent Among College Students",
+      "anno": 2016,
+      "tipo": "Revisione concettuale ed empirica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27044475/",
+      "evidenza": "La ricerca distingue la volontà interna, la comunicazione del consenso e l’interpretazione della disponibilità da parte dell’altra persona.",
+      "limite": "Rassegna in gran parte nordamericana e universitaria, non è una guida legale.",
+      "uso": "Non dedurre il consenso dal silenzio o da una relazione: quando non è chiaro, fermarsi e chiedere."
+    },
+    {
+      "id": "10-08",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Defining and Measuring Sexual Consent within the Context of University Students’ Unwanted and Nonconsensual Sexual Experiences",
+      "anno": 2024,
+      "tipo": "Revisione sistematica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36639939/",
+      "evidenza": "Nei 33 articoli inclusi le definizioni e le misure del consenso variavano, spesso restando implicite.",
+      "limite": "Studi su universitari; una misura di ricerca non stabilisce il consenso in un caso concreto.",
+      "uso": "Evitare test che dichiarino validità del consenso a partire da un diario; ribadire il rispetto dei confini."
+    },
+    {
+      "id": "10-09",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Consenting to sexual activity: the development and psychometric assessment of dual measures of consent",
+      "anno": 2014,
+      "tipo": "Studio psicometrico a metodi misti",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24452630/",
+      "evidenza": "Sono state sviluppate misure distinte per i vissuti interni relativi al consenso e per come viene espresso.",
+      "limite": "Campioni universitari e dati autoriferiti; strumenti di ricerca, non verifica del consenso di altre persone.",
+      "uso": "Non inferire intenzioni altrui da comportamenti descritti. Se non c’è un accordo chiaro, fermarsi."
+    },
+    {
+      "id": "10-10",
+      "tema": "Sessualità, consenso e benessere",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "A randomized trial comparing group mindfulness-based cognitive therapy with group supportive sex education and therapy",
+      "anno": 2021,
+      "tipo": "Studio clinico randomizzato con due interventi attivi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34383535/",
+      "evidenza": "Tra le partecipanti con difficoltà cliniche di interesse o eccitazione, entrambi i programmi specialistici hanno mostrato miglioramenti su diversi esiti riferiti.",
+      "limite": "Campione clinico adulto selezionato e interventi di gruppo condotti da professionisti; non generalizzare a ogni variazione del desiderio.",
+      "uso": "In caso di disagio persistente, offrire informazioni su come rivolgersi a un professionista, non esercizi terapeutici automatici."
+    }
+  ]
+}

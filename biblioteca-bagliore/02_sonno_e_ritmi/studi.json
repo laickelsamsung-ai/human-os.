@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Sonno e ritmi",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "02-01",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Palmer et al. — Come cambia l’esperienza emotiva dopo meno sonno",
+      "anno": 2024,
+      "tipo": "revisione sistematica e meta-analisi di studi sperimentali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38127505/",
+      "evidenza": "Nei 154 studi inclusi, limitare o interrompere il sonno ha ridotto in media le emozioni positive e aumentato i sintomi d’ansia; altri esiti emotivi erano meno uniformi.",
+      "limite": "Effetti medi di protocolli sperimentali vari; una singola notte non spiega né diagnostica lo stato d’animo di una persona.",
+      "uso": "Mostrare sonno e umore nei check-in della stessa persona, segnalando la co-occorrenza senza dire che uno causa l’altro."
+    },
+    {
+      "id": "02-02",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Phillips et al. — Che cosa racconta la regolarità oltre alle ore dormite",
+      "anno": 2017,
+      "tipo": "studio osservazionale prospettico",
+      "url": "https://doi.org/10.1038/s41598-017-03171-4",
+      "evidenza": "Tra 61 studenti seguiti per 30 giorni, orari meno regolari si associavano a una fase circadiana più tardiva e a risultati accademici inferiori.",
+      "limite": "Campione piccolo di universitari e disegno osservazionale; non prova che cambiare orari migliori i voti.",
+      "uso": "Permettere di vedere separatamente durata e variabilità di ora di coricamento e risveglio, se registrate."
+    },
+    {
+      "id": "02-03",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Wright et al. — Luce naturale e orologio biologico",
+      "anno": 2013,
+      "tipo": "esperimento sul campo a misure ripetute",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23910656/",
+      "evidenza": "Dopo una settimana in campeggio estivo con luce naturale, il ritmo della melatonina risultava mediamente anticipato rispetto a una settimana nella vita abituale con illuminazione elettrica.",
+      "limite": "Gruppo molto piccolo; col campeggio sono cambiati anche ambiente, abitudini e attività, non solo la luce.",
+      "uso": "Spiegare perché può essere interessante annotare quando si è stati all’aperto, senza stimare la fase circadiana dal diario."
+    },
+    {
+      "id": "02-04",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Chang et al. — Lettura serale su schermo luminoso o su carta",
+      "anno": 2015,
+      "tipo": "studio randomizzato crossover di laboratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+      "evidenza": "Nel protocollo, leggere di sera su un e-reader luminoso invece che su carta ha ritardato la fase biologica e l’addormentamento, con minore vigilanza soggettiva al mattino.",
+      "limite": "Esposizione serale prolungata, dispositivo e luminosità specifici, campione ridotto: non equivale a ogni uso del telefono.",
+      "uso": "Invitare, se interessa, a confrontare due routine serali comparabili senza vendere filtri o imporre il divieto di schermi."
+    },
+    {
+      "id": "02-05",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Stothard et al. — Luce naturale, stagioni e weekend",
+      "anno": 2017,
+      "tipo": "interventi sul campo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28162893/",
+      "evidenza": "L’esposizione alla luce naturale in inverno e un weekend estivo in campeggio hanno anticipato alcuni indicatori del ritmo sonno-veglia rispetto agli ambienti abituali osservati.",
+      "limite": "Campioni piccoli e contesti particolari; una breve uscita quotidiana non è lo stesso intervento.",
+      "uso": "Lasciare che l’utente distingua giornate libere, weekend e giorni di lavoro quando esplora i propri orari."
+    },
+    {
+      "id": "02-06",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Van Dongen et al. — Restrizione ripetuta del sonno e attenzione",
+      "anno": 2003,
+      "tipo": "studio controllato di laboratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12683469/",
+      "evidenza": "Con più notti a sonno limitato, i cali nei compiti di attenzione si sono accumulati, mentre l’aumento della sonnolenza avvertita non seguiva sempre la stessa progressione.",
+      "limite": "Limitazione sperimentale in adulti sani; non misura l’idoneità personale a guidare o a lavorare.",
+      "uso": "Mostrare una serie di notti consecutive invece di leggere solo l’ultima, senza produrre un punteggio d’idoneità."
+    },
+    {
+      "id": "02-07",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Vetter et al. — Turni di lavoro e orari preferiti di sonno",
+      "anno": 2015,
+      "tipo": "intervento sul campo in lavoratori a turni",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25772446/",
+      "evidenza": "In quel contesto, riorganizzare i turni per ridurre alcune incompatibilità con il cronotipo ha migliorato gli esiti di sonno riferiti e ridotto il disallineamento degli orari.",
+      "limite": "Intervento in un’azienda con turni specifici; il diario non è uno strumento per stimare con certezza il cronotipo.",
+      "uso": "Consentire di etichettare i turni e confrontare risvegli dopo notti lavorative e libere solo se ci sono abbastanza dati."
+    },
+    {
+      "id": "02-08",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Czeisler et al. — La risposta dell’orologio biologico dipende dall’ora della luce",
+      "anno": 1989,
+      "tipo": "esperimento di laboratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2734611/",
+      "evidenza": "L’esposizione controllata a luce intensa ha spostato il ritmo circadiano; direzione e intensità del cambiamento dipendevano dalla fase in cui arrivava la luce.",
+      "limite": "Protocollo di laboratorio con luce intensa e misurazione di fase; non è una guida alla fototerapia fai da te.",
+      "uso": "Non promettere che più luce a qualsiasi ora produca lo stesso effetto; niente istruzioni di trattamento nell’app."
+    },
+    {
+      "id": "02-09",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Windred et al. — Regolarità del sonno nella coorte UK Biobank",
+      "anno": 2024,
+      "tipo": "studio di coorte prospettico",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidenza": "In oltre 60.000 partecipanti, la regolarità misurata con accelerometri era associata agli esiti di mortalità e, in queste analisi, risultava un indicatore statistico più forte della sola durata.",
+      "limite": "Associazioni osservazionali in adulti soprattutto di mezza età e anziani; non produce stime individuali applicabili a un diario.",
+      "uso": "Mostrare regolarità e durata come due descrizioni separate. Non mostrare rischi di mortalità o allarmi sulla base dei check-in."
+    },
+    {
+      "id": "02-10",
+      "tema": "Sonno e ritmi",
+      "canale": "dialogo_generale",
+      "titolo": "Tasali et al. — Estendere il sonno nella vita quotidiana",
+      "anno": 2022,
+      "tipo": "studio clinico randomizzato",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35129580/",
+      "evidenza": "In 80 adulti con sovrappeso e poco sonno abituale, l’intervento per dormire di più per due settimane ha aumentato il sonno e ridotto l’apporto energetico medio rispetto al gruppo di controllo.",
+      "limite": "Campione selezionato e osservazione breve; l’apporto energetico è una misura alimentare, non la sensazione di energia.",
+      "uso": "Tenere distinti appetito, ore dormite ed energia percepita; non promettere dimagrimento né proporre obiettivi calorici."
+    }
+  ]
+}

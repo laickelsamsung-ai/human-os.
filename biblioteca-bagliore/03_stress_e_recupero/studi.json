@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Stress e recupero",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "03-01",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "The Recovery Experience Questionnaire: development and validation of a measure for assessing recuperation and unwinding from work",
+      "anno": 2007,
+      "tipo": "studio di sviluppo e validazione psicometrica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17638488/",
+      "evidenza": "Gli autori distinguono quattro esperienze di recupero: distacco mentale, rilassamento, imparare o padroneggiare qualcosa, e libertà di decidere come usare il tempo.",
+      "limite": "Identifica dimensioni misurabili; non prova che una strategia produca gli stessi benefici per tutte le persone.",
+      "uso": "Se hai già finito di lavorare, scegli tra riposo, attività piacevole da imparare o tempo senza impegni e nota quale ti serve oggi."
+    },
+    {
+      "id": "03-02",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "Switching off mentally: predictors and consequences of psychological detachment from work during off-job time",
+      "anno": 2005,
+      "tipo": "studio osservazionale con diari giornalieri",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16248688/",
+      "evidenza": "In 87 lavoratori seguiti per tre giorni, il distacco serale dal lavoro era associato a meno fatica e a un umore migliore; il carico di lavoro era associato a maggiore difficoltà a staccare.",
+      "limite": "Studio breve e in gran parte basato su autodichiarazioni; non dimostra causalità.",
+      "uso": "A fine turno, prova a scrivere il primo compito di domani prima di chiudere. Nota se ti aiuta a lasciarlo lì invece di rimuginarci."
+    },
+    {
+      "id": "03-03",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "A Meta-Analysis on Antecedents and Outcomes of Detachment from Work",
+      "anno": 2017,
+      "tipo": "meta-analisi di studi sul lavoro",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.02072/full",
+      "evidenza": "Negli studi sui dipendenti, riuscire a staccare dal lavoro era mediamente associato a meno esaurimento e fatica e a sonno percepito migliore; non emergeva una relazione media significativa con gli indicatori fisiologici di stress.",
+      "limite": "Molti dati sono osservazionali e autodichiarati; non vale per tutte le situazioni, né giustifica trascurare responsabilità di reperibilità.",
+      "uso": "Se puoi farlo senza compromettere la reperibilità, proteggi un breve intervallo dopo il lavoro da messaggi non urgenti, e vedi come ti senti."
+    },
+    {
+      "id": "03-04",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "Did you have a nice evening? A day-level study on recovery experiences, sleep, and affect",
+      "anno": 2008,
+      "tipo": "studio osservazionale con misure ripetute",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18457495/",
+      "evidenza": "Fra 166 dipendenti, le attività serali di rilassamento erano associate a più serenità il mattino dopo; quelle che offrivano una nuova sfida erano associate a maggiore attivazione positiva.",
+      "limite": "Una sola settimana fra dipendenti della pubblica amministrazione; associazione, non causa.",
+      "uso": "Per capire quale recupero preferisci, confronta nel tuo diario una serata calma e una con un hobby che ti coinvolge."
+    },
+    {
+      "id": "03-05",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "Meditation Programs for Psychological Stress and Well-being",
+      "anno": 2014,
+      "tipo": "revisione sistematica e meta-analisi",
+      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1809754",
+      "evidenza": "I programmi di mindfulness hanno mostrato risultati modesti per alcuni esiti, fra cui ansia e sintomi depressivi; le evidenze erano meno solide per stress e disagio.",
+      "limite": "Molti campioni avevano condizioni cliniche e i protocolli variavano; non equivale a una cura o al risultato di una singola pausa.",
+      "uso": "Se ti va, prova un breve momento di attenzione a ciò che percepisci intorno a te, senza sforzarti di rilassarti. Se non ti aiuta, scegli un’altra pausa."
+    },
+    {
+      "id": "03-06",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "anno": 2023,
+      "tipo": "studio randomizzato remoto",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
+      "evidenza": "Nello studio, le pratiche respiratorie strutturate, in particolare quella con enfasi sull’espirazione, hanno migliorato l’umore e ridotto la frequenza respiratoria rispetto al gruppo di meditazione mindfulness.",
+      "limite": "Protocollo breve; esiti e contesto non dimostrano trattamento dell’ansia o efficacia in presenza di sintomi respiratori.",
+      "uso": "Se chiedi un modo di fare pausa, valuta una breve sosta con respirazione comoda, senza forzare o trattenere il respiro."
+    },
+    {
+      "id": "03-07",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "The Effect of Diaphragmatic Breathing on Attention, Negative Affect and Stress in Healthy Adults",
+      "anno": 2017,
+      "tipo": "piccolo studio controllato randomizzato",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00874/full",
+      "evidenza": "In adulti sani assegnati a un programma di respirazione diaframmatica o al controllo, il gruppo di intervento ha mostrato miglioramenti in alcuni esiti di attenzione, affetto negativo e cortisolo.",
+      "limite": "Campione ridotto, allenamento strutturato e confronto limitato; non estendere il risultato a sintomi clinici o attribuirlo a una singola respirazione.",
+      "uso": "Se ti serve un momento per rallentare, fai una breve pausa senza forzare il respiro e nota se ti è stata gradevole."
+    },
+    {
+      "id": "03-08",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "Mindfulness on-the-go: Effects of a mindfulness meditation app on work stress and well-being",
+      "anno": 2019,
+      "tipo": "studio randomizzato con controllo in lista d’attesa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29723001/",
+      "evidenza": "In 238 dipendenti britannici, il gruppo a cui è stata offerta un’app di mindfulness ha riportato miglioramenti in alcuni indicatori di benessere e stress lavorativo rispetto alla lista d’attesa.",
+      "limite": "Il confronto non isola l’effetto dell’app da aspettative, attenzione e tempo dedicato; non vale per ogni app.",
+      "uso": "Se preferisci qualcosa di guidato, prova una breve pratica che puoi interrompere liberamente e valuta se ti viene voglia di ripeterla, senza obiettivi obbligatori."
+    },
+    {
+      "id": "03-09",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "Association of enjoyable leisure activities with psychological and physical well-being",
+      "anno": 2009,
+      "tipo": "analisi osservazionale di quattro campioni",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19592515/",
+      "evidenza": "Chi riferiva più attività di svago piacevoli tendeva a riportare stati psicologici migliori; erano presenti anche associazioni con alcune misure fisiche.",
+      "limite": "Il tempo libero e la salute possono influenzarsi a vicenda. Lo studio non assegna attività né dimostra che un hobby riduca lo stress.",
+      "uso": "Scegli una cosa già piacevole e realistica per stasera. Domani nota se ti sei sentito più riposato, senza trasformarla in un compito."
+    },
+    {
+      "id": "03-10",
+      "tema": "Stress e recupero",
+      "canale": "dialogo_generale",
+      "titolo": "Effects of occupational stress management intervention programs: a meta-analysis",
+      "anno": 2008,
+      "tipo": "meta-analisi di interventi sullo stress lavorativo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18211170/",
+      "evidenza": "Nella letteratura esaminata, gli interventi di gestione dello stress al lavoro producevano miglioramenti medi, particolarmente nei programmi cognitivo-comportamentali.",
+      "limite": "Studi e programmi diversi; non dimostra che un esercizio in chat sostituisca un percorso o cambi l’ambiente lavorativo.",
+      "uso": "Distingui un ostacolo concreto che puoi cambiare da uno strutturale da segnalare. Scegli un primo passo, senza attribuirti la responsabilità di tutto."
+    }
+  ]
+}

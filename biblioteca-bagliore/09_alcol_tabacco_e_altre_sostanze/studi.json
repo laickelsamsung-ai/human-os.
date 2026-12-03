@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Alcol, tabacco e altre sostanze",
+  "ambito": "spazio_privato_editoriale",
+  "studi": [
+    {
+      "id": "09-01",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Effectiveness of brief alcohol interventions in primary care populations",
+      "anno": 2018,
+      "tipo": "Revisione sistematica Cochrane e metanalisi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29476653/",
+      "evidenza": "Nelle cure primarie, brevi colloqui con professionisti hanno ridotto in media il consumo riferito rispetto al supporto minimo o assente, tra persone con consumi rischiosi.",
+      "limite": "Media di gruppo; non riguarda la gestione autonoma dell’astinenza e non dimostra efficacia per una chat.",
+      "uso": "Su richiesta, aiutare a preparare una domanda da portare al medico, senza stimare soglie individuali."
+    },
+    {
+      "id": "09-02",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Personalised digital interventions for reducing hazardous and harmful alcohol consumption in community-dwelling populations",
+      "anno": 2017,
+      "tipo": "Revisione sistematica Cochrane e metanalisi",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6483779/",
+      "evidenza": "I programmi digitali studiati hanno mostrato una riduzione media modesta del consumo rispetto ai controlli, soprattutto nei mesi successivi.",
+      "limite": "Programmi molto diversi; nessuna prova di equivalenza a un colloquio professionale né di efficacia per HUMAN OS.",
+      "uso": "Consentire una riflessione privata e facoltativa; non produrre istruzioni cliniche o notifiche sensibili."
+    },
+    {
+      "id": "09-03",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Alcoholics Anonymous and other 12-step programs for alcohol use disorder",
+      "anno": 2020,
+      "tipo": "Revisione sistematica Cochrane e metanalisi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32159228/",
+      "evidenza": "Alcuni programmi strutturati di facilitazione in 12 passi hanno prodotto più astinenza continuativa a 12 mesi rispetto ad altri interventi, in partecipanti con disturbo da uso di alcol.",
+      "limite": "I programmi non sono tutti equivalenti. L’astinenza non esaurisce gli esiti studiati e non impone un percorso personale.",
+      "uso": "Se la persona chiede aiuto, presentare il sostegno tra pari come una delle opzioni, non come alternativa obbligata alle cure."
+    },
+    {
+      "id": "09-04",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Individual behavioural counselling for smoking cessation",
+      "anno": 2017,
+      "tipo": "Revisione sistematica Cochrane di studi randomizzati",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28361496/",
+      "evidenza": "Il counseling individuale per smettere di fumare ha in media funzionato meglio del supporto minimo negli studi inclusi.",
+      "limite": "Colloqui con persone formate: i risultati non si trasferiscono a un chatbot. Gli interventi variavano.",
+      "uso": "Se l’utente lo desidera, indirizzare a un servizio antifumo verificato, senza colpevolizzare."
+    },
+    {
+      "id": "09-05",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Telephone counselling for smoking cessation",
+      "anno": 2019,
+      "tipo": "Revisione sistematica Cochrane e metanalisi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31045250/",
+      "evidenza": "Il supporto telefonico proattivo ha aumentato in media le probabilità di smettere per chi aveva contattato una linea antifumo.",
+      "limite": "Non è chiaro quali tempi e quante telefonate siano ottimali. Non è un confronto tra singole persone.",
+      "uso": "Presentare il supporto telefonico come scelta facoltativa e verificare i recapiti prima di fornirli."
+    },
+    {
+      "id": "09-06",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Mobile phone text messaging and app-based interventions for smoking cessation",
+      "anno": 2019,
+      "tipo": "Revisione sistematica Cochrane e metanalisi",
+      "url": "https://doi.org/10.1002/14651858.CD006611.pub5",
+      "evidenza": "I programmi strutturati via SMS hanno mostrato benefici rispetto al supporto minimo; le evidenze sulle app erano più incerte.",
+      "limite": "SMS e app non sono intercambiabili; efficacia e privacy di HUMAN OS non sono state valutate.",
+      "uso": "Distinguere i promemoria facoltativi da un percorso antifumo clinicamente valutato."
+    },
+    {
+      "id": "09-07",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Psychosocial interventions for cannabis use disorder",
+      "anno": 2016,
+      "tipo": "Revisione sistematica Cochrane di studi randomizzati",
+      "url": "https://www.cochrane.org/evidence/CD005336_psychosocial-interventions-cannabis-use-disorder",
+      "evidenza": "Alcuni interventi psicologici strutturati hanno ridotto la frequenza d’uso nel breve periodo, rispetto a controlli minimi o inattivi.",
+      "limite": "Studi eterogenei, prevalentemente statunitensi e con maggioranza maschile; benefici a lungo termine non costanti.",
+      "uso": "Spiegare che esistono opzioni professionali di supporto, senza suggerire che l’app sostituisca la valutazione."
+    },
+    {
+      "id": "09-08",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Risk-thresholds for the association between frequency of cannabis use and the development of psychosis",
+      "anno": 2023,
+      "tipo": "Revisione sistematica e metanalisi di studi epidemiologici",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35321777/",
+      "evidenza": "Negli studi osservazionali, un uso più frequente di cannabis era associato a un rischio maggiore di psicosi a livello di popolazione.",
+      "limite": "Associazione osservazionale; non predice il rischio individuale né stabilisce una frequenza sicura.",
+      "uso": "Evitare percentuali personalizzate o soglie rassicuranti; se ci sono preoccupazioni, indirizzare a un professionista."
+    },
+    {
+      "id": "09-09",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Psychosocial interventions for stimulant use disorder",
+      "anno": 2024,
+      "tipo": "Revisione sistematica Cochrane di studi randomizzati",
+      "url": "https://www.cochrane.org/evidence/CD011866_do-psychosocial-treatments-help-people-stimulant-use-disorder",
+      "evidenza": "Il supporto psicosociale ha ridotto gli abbandoni. Rispetto alle cure abituali, può fare poca o nessuna differenza sulla frequenza d’uso.",
+      "limite": "Interventi diversi e pochi confronti diretti; non fornisce istruzioni di autotrattamento.",
+      "uso": "Se la persona chiede supporto, evidenziare la possibilità di un percorso assistito senza ideare un piano di trattamento."
+    },
+    {
+      "id": "09-10",
+      "tema": "Alcol, tabacco e altre sostanze",
+      "canale": "spazio_privato_editoriale",
+      "titolo": "Motivational interviewing for substance use reduction",
+      "anno": 2023,
+      "tipo": "Revisione sistematica Cochrane e metanalisi",
+      "url": "https://www.cochrane.org/evidence/CD008063_does-motivational-interviewing-help-people-reduce-their-use-alcohol-drugs-or-both",
+      "evidenza": "Il colloquio motivazionale può avere un piccolo beneficio a breve termine rispetto a nessun intervento; rispetto ad altri interventi attivi il vantaggio chiaro non emerge.",
+      "limite": "Certezza variabile, risultati incoerenti; si tratta di colloqui condotti da professionisti formati.",
+      "uso": "Chiedere se la persona vuole informazioni o risorse, senza imitare un terapeuta né interpretare il suo silenzio."
+    }
+  ]
+}

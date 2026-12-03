@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Energia e pause",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "01-01",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Albulescu et al. — Micro-pause, stanchezza e vigore",
+      "anno": 2022,
+      "tipo": "revisione sistematica e meta-analisi",
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidenza": "Le micro-pause hanno dato, in media, piccoli benefici su vigore e stanchezza; il vantaggio complessivo sulla prestazione non era statisticamente chiaro.",
+      "limite": "Attività, contesti e durate differivano tra gli studi; non indica una durata ottimale per tutti.",
+      "uso": "Suggerire una breve pausa facoltativa e confrontare l’energia percepita prima e dopo, senza promettere maggiore produttività."
+    },
+    {
+      "id": "01-02",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Bergouignan et al. — Movimento distribuito nella giornata",
+      "anno": 2016,
+      "tipo": "studio randomizzato crossover",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27809874/",
+      "evidenza": "In 30 adulti sedentari, brevi camminate distribuite nella giornata hanno migliorato l’energia percepita; rispetto alla seduta continua, hanno anche migliorato l’umore e ridotto la stanchezza.",
+      "limite": "Studio di una sola giornata per condizione, con camminata su tapis roulant; non misura il mantenimento dell’effetto.",
+      "uso": "Proporre di annotare come ci si sente dopo una pausa di movimento scelta e accessibile, senza copiare il protocollo."
+    },
+    {
+      "id": "01-03",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "de Bloom et al. — Passeggiata o rilassamento durante la pausa pranzo",
+      "anno": 2017,
+      "tipo": "due studi randomizzati controllati",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0272494417300294",
+      "evidenza": "In 153 lavoratori finlandesi, passeggiate al parco e rilassamento in pausa pranzo hanno mostrato alcuni benefici sul recupero, deboli, brevi e variabili con la stagione.",
+      "limite": "Campione lavorativo specifico; nessuna prova che una modalità sia sempre la migliore.",
+      "uso": "Far scegliere tra una pausa tranquilla e una passeggiata e chiedere quale sembra più ristoratrice nel contesto personale."
+    },
+    {
+      "id": "01-04",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Hunter e Wu — Preferenza personale e momento della pausa",
+      "anno": 2016,
+      "tipo": "studio osservazionale con rilevazioni ripetute",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26375961/",
+      "evidenza": "Fra 95 lavoratori osservati per cinque giorni, le pause trascorse con attività preferite e quelle prese prima nel turno si associavano a maggiore recupero percepito.",
+      "limite": "Chi ha scelto attività e orari diversi poteva distinguersi per altri fattori; l’associazione non dimostra causalità.",
+      "uso": "Chiedere «Quale pausa hai scelto e quanto ti ha ricaricato?» senza imporre un orario."
+    },
+    {
+      "id": "01-05",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Trougakos et al. — Autonomia durante la pausa pranzo",
+      "anno": 2014,
+      "tipo": "studio osservazionale con rilevazioni ripetute",
+      "url": "https://doi.org/10.5465/amj.2011.1072",
+      "evidenza": "Il legame tra le attività in pausa pranzo e la fatica a fine lavoro variava con la libertà percepita di scegliere come trascorrere la pausa.",
+      "limite": "Non è un esperimento randomizzato; carico, ambiente e orari potrebbero contribuire alle differenze.",
+      "uso": "Tenere separata la modalità dalla libertà di scelta: chiedere se la pausa è stata scelta o imposta dal contesto."
+    },
+    {
+      "id": "01-06",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Kim, Park e Headrick — Tipi di micro-pausa in un call center",
+      "anno": 2018,
+      "tipo": "studio osservazionale con rilevazioni ripetute",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29595289/",
+      "evidenza": "Tra 71 addetti, pause per rilassarsi, socializzare o cambiare attività mentale erano associate a più emozioni positive; il legame indiretto con le vendite non valeva in tutti i gruppi.",
+      "limite": "Un solo ambito lavorativo e analisi di associazione: non mostra che una pausa faccia vendere di più.",
+      "uso": "Offrire categorie neutre per capire quale tipo di pausa si associa al proprio stato d’animo, non alla produttività altrui."
+    },
+    {
+      "id": "01-07",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Kim, Cho e Park — Stanchezza mattutina e scelta delle micro-pause",
+      "anno": 2022,
+      "tipo": "due studi osservazionali con rilevazioni ripetute",
+      "url": "https://doi.org/10.1037/apl0000891",
+      "evidenza": "Due studi giornalieri hanno collegato sonno percepito, stanchezza mattutina, micro-pause ed esiti a fine turno; nel secondo emergeva anche il ruolo dell’autonomia percepita.",
+      "limite": "Le catene statistiche non sono prova di causa; una pausa non compensa automaticamente la mancanza di sonno.",
+      "uso": "Se l’utente lo desidera, mostrare insieme energia mattutina e pause già registrate, senza dedurre il motivo di un calo."
+    },
+    {
+      "id": "01-08",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Ariga e Lleras — Cambi brevi di compito e attenzione",
+      "anno": 2011,
+      "tipo": "esperimento di laboratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21211793/",
+      "evidenza": "In un compito di vigilanza, brevi e rari cambi temporanei di obiettivo hanno impedito il tipico calo di attenzione osservato nella condizione continua.",
+      "limite": "Compito di laboratorio specifico: non dimostra che qualsiasi interruzione, notifica o pausa aiuti a concentrarsi.",
+      "uso": "Proporre un esperimento personale a basso rischio: interrompere brevemente un compito monotono e notare com’è la ripresa."
+    },
+    {
+      "id": "01-09",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Brooks e Lack — Recupero dopo sonnellini pomeridiani di diversa durata",
+      "anno": 2006,
+      "tipo": "esperimento crossover di laboratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16796222/",
+      "evidenza": "Dopo una notte accorciata, alcuni sonnellini brevi hanno migliorato rapidamente vigilanza e stanchezza; quelli più lunghi potevano inizialmente lasciare più intontiti.",
+      "limite": "Campione piccolo e giovane, sonno notturno ridotto apposta e contesto controllato; nessun orario o durata universali.",
+      "uso": "Se una persona annota un riposo, distinguere energia al risveglio ed energia dopo un po’, senza proporlo a tutti."
+    },
+    {
+      "id": "01-10",
+      "tema": "Energia e pause",
+      "canale": "dialogo_generale",
+      "titolo": "Bennett, Bakker e Field — Staccare dal lavoro e recuperare",
+      "anno": 2018,
+      "tipo": "meta-analisi",
+      "url": "https://doi.org/10.1002/job.2217",
+      "evidenza": "In 54 campioni, staccare mentalmente dal lavoro era associato a minore fatica; poter decidere come usare il tempo libero era associato a maggiore vigore.",
+      "limite": "Misure, tempi e lavori differenti; le associazioni aggregate non quantificano l’effetto sulla singola persona.",
+      "uso": "Chiedere «Quando hai smesso di lavorare, sei riuscito anche a staccare con la testa?» senza trasformare la risposta in un voto."
+    }
+  ]
+}

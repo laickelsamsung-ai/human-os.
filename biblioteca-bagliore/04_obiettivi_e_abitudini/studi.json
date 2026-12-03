@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Obiettivi e abitudini",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "04-01",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Implementation Intentions and Goal Achievement: A Meta-Analysis of Effects and Processes",
+      "anno": 2006,
+      "tipo": "meta-analisi di esperimenti",
+      "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+      "evidenza": "Piani che collegano una situazione riconoscibile a un’azione specifica hanno in media aiutato a tradurre le intenzioni in azioni.",
+      "limite": "Situazioni, obiettivi e misure differivano; non dimostra che ogni piano sia adatto o che basti volere qualcosa.",
+      "uso": "Scrivi «quando finisco [azione già esistente], faccio [passo piccolo]»; verifica nei prossimi giorni se il segnale ti fa partire."
+    },
+    {
+      "id": "04-02",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "How are habits formed: Modelling habit formation in the real world",
+      "anno": 2010,
+      "tipo": "studio longitudinale con autodichiarazioni",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejsp.674",
+      "evidenza": "Ripetere un’azione nello stesso contesto si accompagnava a un aumento graduale dell’automaticità, con tempi molto diversi fra persone e comportamenti.",
+      "limite": "Campione e azioni circoscritti; non stabilisce un numero di giorni universale per formare un’abitudine.",
+      "uso": "Aggancia un gesto piccolo a un momento stabile. Dopo una settimana chiediti se lo ricordi più facilmente, senza scadenze fisse."
+    },
+    {
+      "id": "04-03",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence",
+      "anno": 2016,
+      "tipo": "meta-analisi di studi sperimentali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26479070/",
+      "evidenza": "Gli interventi che aumentavano il monitoraggio dei progressi miglioravano in media il raggiungimento degli obiettivi; registrare il progresso era una caratteristica favorevole in alcune analisi.",
+      "limite": "L’effetto medio non predice la risposta della singola persona; registrare troppo può essere poco sostenibile.",
+      "uso": "Tieni una spunta privata e facoltativa per l’unica azione che stai provando questa settimana; non serve un punteggio."
+    },
+    {
+      "id": "04-04",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Megastudies improve the impact of applied behavioural science",
+      "anno": 2021,
+      "tipo": "grande esperimento randomizzato sul campo",
+      "url": "https://www.nature.com/articles/s41586-021-04128-4",
+      "evidenza": "Fra 54 programmi digitali confrontati in una stessa catena di palestre, quasi metà aumentava le visite durante l’intervento, mentre pochi mostravano un effetto misurabile dopo.",
+      "limite": "Clienti di una catena statunitense; la frequenza di accesso non dice quanto facessero esercizio e non generalizza a tutti i comportamenti.",
+      "uso": "Se salti un giorno, prova a riprendere alla prossima occasione reale. Valuta il rientro, non la serie perfetta."
+    },
+    {
+      "id": "04-05",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling",
+      "anno": 2014,
+      "tipo": "esperimento randomizzato sul campo",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2013.1784",
+      "evidenza": "Abbinare l’accesso a un audiolibro piacevole alle visite in palestra ha favorito inizialmente la frequenza, con attenuazione degli effetti nel tempo.",
+      "limite": "Campione e ricompensa specifici; l’abbinamento non funziona necessariamente per altre attività.",
+      "uso": "Abbina un compito ripetitivo a qualcosa di piacevole e compatibile, come un podcast mentre sistemi. Se l’effetto svanisce, cambia abbinamento."
+    },
+    {
+      "id": "04-06",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Using implementation intentions prompts to enhance influenza vaccination rates",
+      "anno": 2011,
+      "tipo": "esperimento randomizzato sul campo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21670283/",
+      "evidenza": "Fra dipendenti invitati a vaccinarsi, un promemoria che chiedeva di scegliere data e orario ha aumentato le adesioni rispetto al promemoria standard.",
+      "limite": "Azione singola in un contesto lavorativo con appuntamenti disponibili; non dimostra lo stesso effetto per abitudini quotidiane.",
+      "uso": "Quando devi fare una cosa precisa e già decisa, scegli una finestra concreta sul calendario invece di lasciarla a «poi»."
+    },
+    {
+      "id": "04-07",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Put Your Imperfections Behind You: Temporal Landmarks Spur Goal Initiation When They Signal New Beginnings",
+      "anno": 2015,
+      "tipo": "serie di esperimenti",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26546079/",
+      "evidenza": "Descrivere una data come inizio di un nuovo periodo ha aumentato la propensione a iniziare un obiettivo in alcuni esperimenti.",
+      "limite": "Studi soprattutto sull’avvio, non sulla costanza a lungo termine; non occorre aspettare una ricorrenza per iniziare.",
+      "uso": "Se un nuovo inizio ti motiva, scegli una data vicina e un primo gesto piccolo. Può essere domani, non deve essere lunedì."
+    },
+    {
+      "id": "04-08",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Forming a flossing habit: An exploratory study of the psychological determinants of habit formation",
+      "anno": 2013,
+      "tipo": "studio d’intervento esplorativo con follow-up",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22989272/",
+      "evidenza": "Nei partecipanti, far seguire il filo interdentale allo spazzolamento tendeva a favorire l’abitudine rispetto a farlo prima; frequenza e atteggiamenti contavano anch’essi.",
+      "limite": "Solo 50 persone e dati in parte autodichiarati; non è una regola universale sull’ordine di ogni routine.",
+      "uso": "Sperimenta se ti viene più naturale fare il nuovo gesto subito dopo una routine che fai già, senza aggiungere sveglie inutili."
+    },
+    {
+      "id": "04-09",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Self-regulation of goal setting: turning free fantasies about the future into binding goals",
+      "anno": 2001,
+      "tipo": "serie di esperimenti sul contrasto mentale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11374746/",
+      "evidenza": "Accostare il futuro desiderato agli ostacoli presenti rendeva l’impegno più sensibile a quanto l’obiettivo appariva realizzabile.",
+      "limite": "Effetto medio e dipendente dalle aspettative; ridimensionare o lasciare un obiettivo può essere un esito utile.",
+      "uso": "Metti in due righe ciò che vuoi e ciò che ti blocca oggi. Poi decidi se ridurre il passo, cambiare piano o rimandare per scelta."
+    },
+    {
+      "id": "04-10",
+      "tema": "Obiettivi e abitudini",
+      "canale": "dialogo_generale",
+      "titolo": "Self-regulation strategies improve self-discipline in adolescents: Benefits of mental contrasting and implementation intentions",
+      "anno": 2011,
+      "tipo": "studio sperimentale in ambiente scolastico",
+      "url": "https://doi.org/10.1080/01443410.2010.506003",
+      "evidenza": "Negli adolescenti studiati, combinare il contrasto fra obiettivo e ostacolo con un piano specifico ha favorito lo svolgimento di esercizi rispetto al confronto.",
+      "limite": "Contesto scolastico e campione specifico; non misura il carattere né dimostra lo stesso effetto negli adulti.",
+      "uso": "Se sai già che cosa ti distrae, definisci un piano di recupero: «Se salto il primo momento utile, riparto dal prossimo con un compito breve»."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schema": "human-os/biblioteca-bagliore-v1",
+  "data_compilazione": "2026-12-03",
+  "temi": [
+    {
+      "cartella": "01_energia_e_pause",
+      "titolo": "Energia e pause",
+      "domanda": "Quando mi aiuta staccare un attimo?",
+      "tag": [
+        "energia",
+        "pause",
+        "affaticamento",
+        "attenzione"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "01_energia_e_pause/INDICE.md",
+      "dati": "01_energia_e_pause/studi.json"
+    },
+    {
+      "cartella": "02_sonno_e_ritmi",
+      "titolo": "Sonno e ritmi",
+      "domanda": "Cosa posso osservare nel rapporto tra sonno, ritmi e umore?",
+      "tag": [
+        "sonno",
+        "ritmo",
+        "regolarità",
+        "umore"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "02_sonno_e_ritmi/INDICE.md",
+      "dati": "02_sonno_e_ritmi/studi.json"
+    },
+    {
+      "cartella": "03_stress_e_recupero",
+      "titolo": "Stress e recupero",
+      "domanda": "Come posso staccare dopo una giornata impegnativa?",
+      "tag": [
+        "stress",
+        "recupero",
+        "distacco",
+        "rilassamento"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "03_stress_e_recupero/INDICE.md",
+      "dati": "03_stress_e_recupero/studi.json"
+    },
+    {
+      "cartella": "04_obiettivi_e_abitudini",
+      "titolo": "Obiettivi e abitudini",
+      "domanda": "Come rendo più facile il prossimo passo?",
+      "tag": [
+        "obiettivi",
+        "abitudini",
+        "piani se-allora",
+        "continuità"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "04_obiettivi_e_abitudini/INDICE.md",
+      "dati": "04_obiettivi_e_abitudini/studi.json"
+    },
+    {
+      "cartella": "05_emozioni_e_autocompassione",
+      "titolo": "Emozioni e autocompassione",
+      "domanda": "Come posso capire quello che provo senza colpevolizzarmi?",
+      "tag": [
+        "emozioni",
+        "etichettatura",
+        "accettazione",
+        "autocompassione"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "05_emozioni_e_autocompassione/INDICE.md",
+      "dati": "05_emozioni_e_autocompassione/studi.json"
+    },
+    {
+      "cartella": "06_movimento_e_benessere",
+      "titolo": "Movimento e benessere",
+      "domanda": "Che piccolo passo posso provare per muovermi di più?",
+      "tag": [
+        "movimento",
+        "camminata",
+        "attività fisica",
+        "benessere"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "06_movimento_e_benessere/INDICE.md",
+      "dati": "06_movimento_e_benessere/studi.json"
+    },
+    {
+      "cartella": "07_relazioni_e_comunicazione",
+      "titolo": "Relazioni e comunicazione",
+      "domanda": "Come posso spiegarmi meglio o ascoltare di più?",
+      "tag": [
+        "relazioni",
+        "ascolto",
+        "comunicazione",
+        "sostegno"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "07_relazioni_e_comunicazione/INDICE.md",
+      "dati": "07_relazioni_e_comunicazione/studi.json"
+    },
+    {
+      "cartella": "08_decisioni_e_problem_solving",
+      "titolo": "Decisioni e risoluzione dei problemi",
+      "domanda": "Come confronto due opzioni o provo una soluzione?",
+      "tag": [
+        "decisioni",
+        "problem solving",
+        "creatività",
+        "feedback"
+      ],
+      "ambito": "dialogo_generale",
+      "numero_studi": 10,
+      "indice": "08_decisioni_e_problem_solving/INDICE.md",
+      "dati": "08_decisioni_e_problem_solving/studi.json"
+    },
+    {
+      "cartella": "09_alcol_tabacco_e_altre_sostanze",
+      "titolo": "Alcol, tabacco e altre sostanze",
+      "domanda": "Quali informazioni affidabili posso leggere senza sentirmi giudicato?",
+      "tag": [
+        "alcol",
+        "tabacco",
+        "nicotina",
+        "cannabis",
+        "sostanze",
+        "sostegno"
+      ],
+      "ambito": "spazio_privato_editoriale",
+      "numero_studi": 10,
+      "indice": "09_alcol_tabacco_e_altre_sostanze/INDICE.md",
+      "dati": "09_alcol_tabacco_e_altre_sostanze/studi.json"
+    },
+    {
+      "cartella": "10_sessualita_consenso_e_benessere",
+      "titolo": "Sessualità, consenso e benessere",
+      "domanda": "Dove trovo informazioni neutrali e rispettose sull’intimità?",
+      "tag": [
+        "consenso",
+        "comunicazione",
+        "sesso",
+        "soddisfazione",
+        "autoerotismo"
+      ],
+      "ambito": "spazio_privato_editoriale",
+      "numero_studi": 10,
+      "indice": "10_sessualita_consenso_e_benessere/INDICE.md",
+      "dati": "10_sessualita_consenso_e_benessere/studi.json"
+    }
+  ],
+  "totale_schede": 100,
+  "integrazione_automatica": false
+}

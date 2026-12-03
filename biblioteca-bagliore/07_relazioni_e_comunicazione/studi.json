@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Relazioni e comunicazione",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "07-01",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "The Relative Effectiveness of Active Listening in Initial Interactions",
+      "anno": 2014,
+      "tipo": "Esperimento di conversazione",
+      "url": "https://doi.org/10.1080/10904018.2013.813234",
+      "evidenza": "Nelle prime conversazioni sperimentali, l’ascolto attivo fece sentire gli interlocutori più compresi del semplice cenno di assenso o del consiglio immediato.",
+      "limite": "Incontri brevi e strutturati: non dice che dare consigli sia sempre sbagliato.",
+      "uso": "Prima di rispondere, prova a dire con parole tue cos’hai capito e chiedi se il punto era quello."
+    },
+    {
+      "id": "07-02",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "What Do You Do When Things Go Right? The Intrapersonal and Interpersonal Benefits of Sharing Positive Events",
+      "anno": 2004,
+      "tipo": "Serie di quattro studi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15301629/",
+      "evidenza": "Condividere un evento positivo si associò a un beneficio per l’umore; risposte percepite come entusiaste e costruttive si associarono a relazioni migliori.",
+      "limite": "Parte dei risultati si basa su autovalutazioni; non dimostra l’effetto in ogni relazione.",
+      "uso": "Se qualcuno ti racconta una buona notizia, chiedi quale parte l’ha reso più felice prima di spostare il discorso."
+    },
+    {
+      "id": "07-03",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "Intimacy as an Interpersonal Process: The Importance of Self-Disclosure, Partner Disclosure, and Perceived Partner Responsiveness in Interpersonal Exchanges",
+      "anno": 1998,
+      "tipo": "Due studi con diario delle interazioni",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599440/",
+      "evidenza": "La vicinanza percepita era collegata a ciò che i partecipanti raccontavano di sé e a quanto si sentivano ascoltati e compresi.",
+      "limite": "Misure soggettive e osservazionali; nessun invito a rivelare informazioni sensibili.",
+      "uso": "Se ti va di condividere qualcosa, scegli tu quanto raccontare e nota se l’altra persona ti fa sentire ascoltato."
+    },
+    {
+      "id": "07-04",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "The Experimental Generation of Interpersonal Closeness: A Procedure and Some Preliminary Findings",
+      "anno": 1997,
+      "tipo": "Serie di esperimenti di laboratorio",
+      "url": "https://doi.org/10.1177/0146167297234003",
+      "evidenza": "Nel confronto iniziale, coppie di estranei che risposero a domande reciproche via via più personali riferirono maggiore vicinanza immediata che con una conversazione leggera.",
+      "limite": "Risultati preliminari: vicinanza immediata non significa amore, fiducia duratura o consenso a rispondere.",
+      "uso": "Prova una domanda aperta e non invasiva, ad esempio su cosa è andato bene oggi; lascia sempre libertà di saltarla."
+    },
+    {
+      "id": "07-05",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "Self-Disclosure and Liking: A Meta-Analytic Review",
+      "anno": 1994,
+      "tipo": "Meta-analisi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7809308/",
+      "evidenza": "Emerse un legame tra apertura personale e simpatia in più direzioni: si può parlare di sé con chi piace già e apprezzare chi si apre.",
+      "limite": "Il rapporto varia con i tipi di confidenza e i disegni di studio; la frequenza ottimale non è nota.",
+      "uso": "Scegli una condivisione piccola e adatta al rapporto, senza aspettarti che l’altra persona ricambi."
+    },
+    {
+      "id": "07-06",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "To Have and to Hold: Gratitude Promotes Relationship Maintenance in Intimate Bonds",
+      "anno": 2012,
+      "tipo": "Serie multimodale: diari, osservazioni e follow-up",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22642482/",
+      "evidenza": "Nelle coppie studiate, sentirsi apprezzati si associava all’apprezzare il partner; l’apprezzamento era a sua volta legato a maggiore attenzione e impegno.",
+      "limite": "Associazioni e previsioni di gruppo, non garanzie di durata o strumenti per valutare la coppia.",
+      "uso": "Se ti viene spontaneo, ringrazia per un gesto concreto e dì che cosa ti ha facilitato."
+    },
+    {
+      "id": "07-07",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "Helping Each Other Grow: Romantic Partner Support, Self-Improvement, and Relationship Quality",
+      "anno": 2010,
+      "tipo": "Due studi, uno longitudinale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20858888/",
+      "evidenza": "Nelle coppie, risposte premurose e aiuto pratico erano percepiti come più utili nel sostenere gli obiettivi personali di critiche o svalutazione.",
+      "limite": "Il follow-up includeva 47 coppie; non dimostra che un singolo consiglio cambi la relazione.",
+      "uso": "Prima di aiutare, chiedi: «Vuoi che ti ascolti o c’è una cosa pratica in cui posso darti una mano?»."
+    },
+    {
+      "id": "07-08",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "A Brief Intervention to Promote Conflict Reappraisal Preserves Marital Quality Over Time",
+      "anno": 2013,
+      "tipo": "Studio randomizzato su 120 coppie",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23804960/",
+      "evidenza": "Ripensare i disaccordi da una prospettiva più neutrale attenuò il calo medio della qualità percepita del rapporto nel periodo d’intervento.",
+      "limite": "Non è terapia di coppia; non usare questo esercizio per minimizzare violenza, coercizione o paura.",
+      "uso": "Per un disaccordo ordinario e sicuro, scrivi come lo descriverebbe una persona neutrale, distinguendo fatti e interpretazioni."
+    },
+    {
+      "id": "07-09",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "The Listener Sets the Tone: High-Quality Listening Increases Attitude Clarity and Behavior-Intention Consequences",
+      "anno": 2018,
+      "tipo": "Serie di studi sperimentali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29347879/",
+      "evidenza": "L’ascolto di qualità aumentò la chiarezza con cui i partecipanti vedevano la propria opinione, non la convinzione che fosse corretta.",
+      "limite": "La chiarezza soggettiva non è accuratezza, accordo né prova di un cambiamento duraturo.",
+      "uso": "Se una persona è indecisa, prova a chiederle quali due aspetti della sua posizione le sembrano più importanti, senza decidere tu."
+    },
+    {
+      "id": "07-10",
+      "tema": "Relazioni e comunicazione",
+      "canale": "dialogo_generale",
+      "titolo": "Accommodation Processes in Close Relationships: Theory and Preliminary Empirical Evidence",
+      "anno": 1991,
+      "tipo": "Serie di studi sui rapporti di coppia",
+      "url": "https://scholars.duke.edu/publication/726546",
+      "evidenza": "Gli autori studiarono quando le persone frenano la risposta impulsiva a un comportamento del partner e scelgono una risposta costruttiva; l’accomodamento era collegato a caratteristiche della relazione.",
+      "limite": "Risultati preliminari; rispondere con calma non richiede tollerare ripetute violazioni dei propri limiti.",
+      "uso": "In un conflitto ordinario e sicuro, prenditi una pausa prima di rispondere e formula un confine o una richiesta concreta."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Movimento e benessere",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "06-01",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "The effect of acute aerobic exercise on positive activated affect — Reed e Ones",
+      "anno": 2006,
+      "tipo": "meta-analisi di studi sull'esercizio acuto",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1469029206000069",
+      "evidenza": "In media, subito dopo una sessione aerobica aumentavano sensazioni di attivazione positiva come il vigore.",
+      "limite": "Esiti autoriferiti e diversi per durata, intensità e tempo di misura; non tutti sperimentano un aumento.",
+      "uso": "Se il movimento è adatto a te, confronta come ti senti prima e dopo un'attività già alla tua portata."
+    },
+    {
+      "id": "06-02",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "The Pleasure and Displeasure People Feel When They Exercise at Different Intensities — Ekkekakis e colleghi",
+      "anno": 2011,
+      "tipo": "revisione di studi su intensità e sensazioni",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21780850/",
+      "evidenza": "Il piacere tendeva a diminuire alle intensità più elevate; vicino alle soglie fisiologiche emergevano differenze fra persone.",
+      "limite": "Non offre un'intensità adatta a ciascun utente e non permette di stimare soglie fisiologiche da un check-in.",
+      "uso": "Fai annotare quale ritmo è stato piacevole, senza proporre battiti o intensità personalizzate."
+    },
+    {
+      "id": "06-03",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "A meta-meta-analysis of the effect of physical activity on depression and anxiety in non-clinical adult populations — Rebar e colleghi",
+      "anno": 2015,
+      "tipo": "meta-meta-analisi in popolazioni adulte non cliniche",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25739893/",
+      "evidenza": "La sintesi ha rilevato diminuzioni medie dei sintomi depressivi e ansiosi in relazione agli interventi di attività fisica considerati.",
+      "limite": "Differenze fra programmi e campioni; variazioni medie di sintomi non sono diagnosi o prova di un esito individuale.",
+      "uso": "Presenta il movimento come opzione di benessere da scegliere, non come un dovere o una terapia sostitutiva."
+    },
+    {
+      "id": "06-04",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "Meta-analysis of acute exercise effects on state anxiety — Ensari e colleghi",
+      "anno": 2015,
+      "tipo": "meta-analisi di studi controllati randomizzati",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25899389/",
+      "evidenza": "Una singola sessione di esercizio mostrò una piccola riduzione media dell'ansia di stato rispetto ai controlli, con risultati variabili.",
+      "limite": "L'ansia del momento non equivale a un disturbo d'ansia; durata e contesti variano.",
+      "uso": "Se la persona desidera muoversi, invitala a osservare come varia la tensione in una situazione quotidiana senza prometterne la riduzione."
+    },
+    {
+      "id": "06-05",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "Association Between Physical Activity and Risk of Depression — Pearce e colleghi",
+      "anno": 2022,
+      "tipo": "revisione sistematica e meta-analisi di coorti prospettiche",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35416941/",
+      "evidenza": "Le coorti registravano un rischio minore di sviluppare depressione tra i partecipanti più attivi; la curva era non lineare.",
+      "limite": "L'associazione può risentire dello stato di salute iniziale e di altri fattori; non quantifica il rischio personale.",
+      "uso": "Se vuoi muoverti più spesso, identifica un'attività accessibile che ti piaccia, senza usare il dato come promessa di prevenzione."
+    },
+    {
+      "id": "06-06",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "Effect of exercise for depression — Noetel e colleghi",
+      "anno": 2024,
+      "tipo": "revisione sistematica e meta-analisi a rete di studi randomizzati",
+      "url": "https://www.bmj.com/content/384/bmj-2023-075847",
+      "evidenza": "In persone con depressione, più modalità di esercizio erano associate a miglioramenti dei sintomi rispetto a vari controlli.",
+      "limite": "Evidenza da bassa a molto bassa per varie modalità; popolazioni cliniche e programmi strutturati, non una prescrizione in chat.",
+      "uso": "Usa solo come contesto generale e riconosci che i sintomi persistenti meritano un confronto con professionisti."
+    },
+    {
+      "id": "06-07",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "Effectiveness of physical activity interventions for improving depression, anxiety and distress — Singh e colleghi",
+      "anno": 2023,
+      "tipo": "panoramica di revisioni sistematiche",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36796860/",
+      "evidenza": "In più popolazioni adulte gli interventi di attività fisica mostrarono benefici medi su sintomi depressivi, ansiosi e disagio.",
+      "limite": "Molte revisioni avevano qualità metodologica bassa e i risultati possono sovrapporsi a quelli di singole meta-analisi.",
+      "uso": "Offri una scelta tra attività familiari e lascia che sia la persona a decidere se e quando integrarla."
+    },
+    {
+      "id": "06-08",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "Breaking up prolonged sitting reduces postprandial glucose and insulin responses — Dunstan e colleghi",
+      "anno": 2012,
+      "tipo": "piccolo studio randomizzato crossover di breve durata",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22374636/",
+      "evidenza": "In condizioni sperimentali, interruzioni della seduta con brevi camminate ridussero alcune risposte postprandiali rispetto alla seduta continua.",
+      "limite": "Campione ristretto e marcatori misurati nel breve termine; non stabilisce regole personali per glicemia o patologie.",
+      "uso": "Se è fattibile e sicuro, proponi un cambio di posizione o una breve pausa dopo un lungo periodo seduto, senza promettere effetti metabolici."
+    },
+    {
+      "id": "06-09",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "Daily steps and all-cause mortality — Paluch e colleghi",
+      "anno": 2022,
+      "tipo": "meta-analisi di 15 coorti osservazionali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/",
+      "evidenza": "Nelle coorti, un numero maggiore di passi al giorno era associato a una mortalità inferiore; l'andamento variava secondo l'età.",
+      "limite": "Passi osservati e possibili fattori confondenti; non prescrive un numero universale e non rappresenta tutte le forme di movimento.",
+      "uso": "Evita la soglia rigida dei passi: confronta solo le tue settimane con misurazioni comparabili, se desideri farlo."
+    },
+    {
+      "id": "06-10",
+      "tema": "Movimento e benessere",
+      "canale": "dialogo_generale",
+      "titolo": "The effect of exercise training on anxiety symptoms among patients — Herring, O'Connor e Dishman",
+      "anno": 2010,
+      "tipo": "revisione sistematica con meta-analisi di studi randomizzati",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20177034/",
+      "evidenza": "Nei gruppi di pazienti studiati, i programmi di esercizio ridussero in media i sintomi ansiosi rispetto ai gruppi senza trattamento.",
+      "limite": "Popolazioni con malattie croniche e protocolli diversi; non definisce una dose sicura o appropriata per una persona.",
+      "uso": "Non elaborare un piano se ci sono limitazioni di salute; semmai aiuta a preparare domande da discutere con chi segue la persona."
+    }
+  ]
+}

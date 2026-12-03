@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Emozioni e autocompassione",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "05-01",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "Antecedent- and response-focused emotion regulation — Gross",
+      "anno": 1998,
+      "tipo": "esperimento di laboratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+      "evidenza": "Cambiare il modo di interpretare un film disgustoso e trattenere le espressioni produssero effetti diversi su esperienza, espressione e fisiologia.",
+      "limite": "Un film di laboratorio non riproduce conflitti reali; nessuna strategia è migliore in ogni situazione.",
+      "uso": "Chiedi se aiuterebbe cercare una seconda lettura di un episodio quotidiano, senza minimizzare ciò che è successo."
+    },
+    {
+      "id": "05-02",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "Individual differences in two emotion regulation processes — Gross e John",
+      "anno": 2003,
+      "tipo": "cinque studi su differenze individuali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12916575/",
+      "evidenza": "L'uso abituale di reinterpretazione e soppressione era associato a profili diversi di emozioni, relazioni e benessere.",
+      "limite": "Associazioni in parte autoriferite; non attribuire causalità, difetti personali o intenzioni.",
+      "uso": "Invita a notare la differenza tra provare un'emozione e decidere se e come esprimerla."
+    },
+    {
+      "id": "05-03",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "Putting feelings into words — Lieberman e colleghi",
+      "anno": 2007,
+      "tipo": "esperimento di neuroimaging",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17576282/",
+      "evidenza": "Dare un'etichetta emotiva a stimoli facciali fu associato a minore risposta dell'amigdala rispetto ad alcuni compiti di confronto.",
+      "limite": "La misura cerebrale non dimostra che nominare un sentimento faccia sempre stare meglio.",
+      "uso": "Offri una sola domanda facoltativa: «Se dovessi dargli un nome, sarebbe rabbia, delusione o altro?»"
+    },
+    {
+      "id": "05-04",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "Facilitating adaptive emotional analysis — Kross e Ayduk",
+      "anno": 2008,
+      "tipo": "due esperimenti controllati",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18469151/",
+      "evidenza": "Nell'analisi di ricordi difficili, osservare l'episodio da una prospettiva più distaccata risultò meno legato a umore negativo rispetto a riviverlo in prima persona.",
+      "limite": "Richiamare episodi su invito in un esperimento non equivale a trattare depressione o traumi.",
+      "uso": "Per un piccolo contrattempo, proponi di descriverlo come farebbe un osservatore gentile; lascia sempre la possibilità di non riparlarne."
+    },
+    {
+      "id": "05-05",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "A Person-by-Situation Approach to Emotion Regulation — Troy, Shallcross e Mauss",
+      "anno": 2013,
+      "tipo": "studio osservazionale con compiti sperimentali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24145331/",
+      "evidenza": "Il legame tra capacità di reinterpretare e sintomi depressivi differiva secondo la controllabilità dei problemi riferiti.",
+      "limite": "Il disegno non stabilisce quale strategia funzioni per una persona; campione di 170 partecipanti.",
+      "uso": "Distingui «c'è qualcosa che puoi cambiare?» da «cosa può aiutarti a reggere la parte che non dipende da te?»"
+    },
+    {
+      "id": "05-06",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "A pilot study and randomized controlled trial of the Mindful Self-Compassion program — Neff e Germer",
+      "anno": 2013,
+      "tipo": "studio pilota e studio randomizzato",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23070875/",
+      "evidenza": "Il gruppo assegnato a un programma di otto settimane riferì maggiori miglioramenti di autocompassione e benessere rispetto alla lista d'attesa.",
+      "limite": "Campioni piccoli e prevalentemente femminili; una frase in chat non equivale al programma.",
+      "uso": "Dopo un errore, proponi di annotare cosa diresti a una persona cara in una situazione simile."
+    },
+    {
+      "id": "05-07",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "Self-Compassion Interventions and Psychosocial Outcomes — Ferrari e colleghi",
+      "anno": 2019,
+      "tipo": "meta-analisi di studi randomizzati",
+      "url": "https://doi.org/10.1007/s12671-019-01134-6",
+      "evidenza": "Gli interventi centrati sull'autocompassione mostrarono benefici medi su diverse misure psicosociali, inclusi alcuni esiti negativi e il benessere.",
+      "limite": "Interventi e gruppi di controllo diversi; non promette lo stesso beneficio per un esercizio isolato.",
+      "uso": "Offri una riflessione breve come prova facoltativa, poi chiedi se il linguaggio più gentile è risultato utile o forzato."
+    },
+    {
+      "id": "05-08",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "A Meta-Analysis of Compassion-Based Interventions — Kirby, Tellegen e Steindl",
+      "anno": 2017,
+      "tipo": "meta-analisi di studi controllati randomizzati",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29029675/",
+      "evidenza": "Gli interventi basati sulla compassione migliorarono in media diverse autovalutazioni, compresa l'autocompassione, rispetto ai controlli.",
+      "limite": "Misure spesso autoriportate e programmi diversi; non usare un diario per misurare un effetto clinico.",
+      "uso": "Chiedi quale gesto di cura verso di sé sarebbe realistico oggi, senza trasformarlo in un punteggio da ottenere."
+    },
+    {
+      "id": "05-09",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "Self-compassion and reactions to unpleasant self-relevant events — Leary e colleghi",
+      "anno": 2007,
+      "tipo": "serie di cinque studi con componente sperimentale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17484611/",
+      "evidenza": "Adottare una prospettiva più compassionevole poteva aiutare a riconoscere il proprio ruolo negli errori senza lasciarsi travolgere dalla reazione negativa.",
+      "limite": "Ricordi, attività e risposte di ricerca non descrivono tutti i tipi di fallimento o responsabilità.",
+      "uso": "Separa «cosa mi dispiace» da «cosa posso riparare», senza chiedere di assolvere o colpevolizzare nessuno."
+    },
+    {
+      "id": "05-10",
+      "tema": "Emozioni e autocompassione",
+      "canale": "dialogo_generale",
+      "titolo": "Self-Compassion Increases Self-Improvement Motivation — Breines e Chen",
+      "anno": 2012,
+      "tipo": "quattro esperimenti psicologici",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22645164/",
+      "evidenza": "Dopo errori o debolezze, la condizione di autocompassione favorì in diversi compiti l'intenzione di riparare o migliorare; in un compito aumentò il tempo di studio dopo un insuccesso.",
+      "limite": "Misure prevalentemente a breve termine e in situazioni controllate; l'intenzione non garantisce il cambiamento.",
+      "uso": "Dopo un contrattempo, prova a scrivere una frase senza insultarti e a scegliere un unico passo riparabile."
+    }
+  ]
+}

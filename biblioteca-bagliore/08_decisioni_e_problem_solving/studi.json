@@ -1,0 +1,127 @@
+{
+  "schema": "human-os/biblioteca-tema-v1",
+  "titolo": "Decisioni e risoluzione dei problemi",
+  "ambito": "dialogo_generale",
+  "studi": [
+    {
+      "id": "08-01",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "The Framing of Decisions and the Psychology of Choice",
+      "anno": 1981,
+      "tipo": "Serie di esperimenti di scelta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+      "evidenza": "Le preferenze cambiarono quando opzioni equivalenti vennero descritte come guadagni anziché come perdite.",
+      "limite": "Scenari strutturati; non tutte le decisioni sono sensibili alla formulazione nello stesso modo.",
+      "uso": "Riscrivi le opzioni usando la stessa unità e lo stesso orizzonte; prova a descriverle sia come ciò che guadagni sia come ciò a cui rinunci."
+    },
+    {
+      "id": "08-02",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Considering the Opposite: A Corrective Strategy for Social Judgment",
+      "anno": 1984,
+      "tipo": "Due esperimenti di laboratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6527215/",
+      "evidenza": "Considerare esplicitamente la possibilità contraria ridusse alcune distorsioni del giudizio più del generico invito all’imparzialità.",
+      "limite": "Esperimenti su giudizi sociali; non prova che la strategia elimini tutti i pregiudizi.",
+      "uso": "Prima di chiudere una decisione, scrivi un fatto plausibile che ti farebbe cambiare idea e controlla se lo conosci già."
+    },
+    {
+      "id": "08-03",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Cognitive Reflection and Decision Making",
+      "anno": 2005,
+      "tipo": "Validazione di un test breve e analisi di associazione",
+      "url": "https://pubs.aeaweb.org/doi/10.1257/089533005775196732",
+      "evidenza": "I punteggi a un breve test su risposte intuitive si associarono a come i partecipanti sceglievano in compiti sul rischio e sul tempo.",
+      "limite": "Una correlazione non dimostra che rallentare migliori ogni scelta. Il test non è un voto da usare nella ragnatela.",
+      "uso": "Se una risposta ti sembra ovvia, fai un controllo mirato: calcolo scritto, verifica di un’ipotesi o confronto con un caso limite."
+    },
+    {
+      "id": "08-04",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Judgment under Uncertainty: Heuristics and Biases",
+      "anno": 1974,
+      "tipo": "Sintesi di risultati sperimentali",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17835457/",
+      "evidenza": "Il lavoro mostra come scorciatoie utili, ad esempio usare il primo numero disponibile come riferimento, possano spostare alcune stime.",
+      "limite": "Non ogni intuizione è distorta; l’entità dell’effetto dipende dal compito.",
+      "uso": "Prima di guardare un preventivo, prova a costruire una stima indipendente da due riferimenti pertinenti."
+    },
+    {
+      "id": "08-05",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Does Incubation Enhance Problem Solving? A Meta-Analytic Review",
+      "anno": 2009,
+      "tipo": "Meta-analisi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19210055/",
+      "evidenza": "Interrompere temporaneamente il tentativo mostrò un beneficio medio, più evidente per alcuni compiti di generazione di idee.",
+      "limite": "Dipende dal tipo di problema, dal lavoro già fatto e da cosa si fa nella pausa; non stabilisce un timer ideale.",
+      "uso": "Se sei bloccato, scrivi il problema in una riga, fai una pausa leggera e torna provando una pista diversa."
+    },
+    {
+      "id": "08-06",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Schema Induction and Analogical Transfer",
+      "anno": 1983,
+      "tipo": "Serie di esperimenti di apprendimento per analogia",
+      "url": "https://www.sciencedirect.com/science/article/pii/0010028583900026",
+      "evidenza": "Confrontare due esempi analoghi facilitò l’estrazione di uno schema utile in un nuovo problema; lavorare su un solo esempio era meno efficace nei compiti studiati.",
+      "limite": "Storie ed esercizi costruiti in laboratorio: le somiglianze di superficie da sole possono trarre in inganno.",
+      "uso": "Trova due problemi già risolti e scrivi la regola che condividono; poi controlla se si applica al tuo caso."
+    },
+    {
+      "id": "08-07",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Types of Creativity Training: Approaches and Their Effectiveness",
+      "anno": 2004,
+      "tipo": "Revisione quantitativa di programmi di formazione",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.2162-6057.2004.tb01238.x",
+      "evidenza": "Diversi programmi diedero risultati differenti; la sintesi identifica approcci alla creatività basati su competenze allenabili anziché presentarla come un tratto immutabile.",
+      "limite": "Programmi e misure eterogenei: non si può promettere lo stesso beneficio da un esercizio in app.",
+      "uso": "Scegli un vincolo reale, scrivi tre alternative e valuta ciascuna con due criteri prima di scegliere."
+    },
+    {
+      "id": "08-08",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Reasoning the Fast and Frugal Way: Models of Bounded Rationality",
+      "anno": 1996,
+      "tipo": "Simulazioni comparative di algoritmi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8888650/",
+      "evidenza": "In simulazioni su specifici compiti di inferenza, una regola semplice poté eguagliare o superare modelli più complessi.",
+      "limite": "Non era una prova che in situazioni nuove, rischiose o irreversibili basti un solo criterio.",
+      "uso": "Per una scelta reversibile e poco importante, scegli prima il requisito decisivo; se il costo dell’errore è alto, raccogli più informazioni."
+    },
+    {
+      "id": "08-09",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Production Blocking and Idea Generation: Does Blocking Interfere with Cognitive Processes?",
+      "anno": 2003,
+      "tipo": "Esperimenti su brainstorming e attese",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022103103000404",
+      "evidenza": "Aspettare il turno per esporre un’idea può ostacolare il flusso di idee nel brainstorming di gruppo.",
+      "limite": "Misura processi di generazione, non la qualità di ogni decisione di gruppo; il gruppo può essere utile nella selezione.",
+      "uso": "Durante un confronto, chiedi a tutti di annotare idee in parallelo per qualche minuto e condividetele solo dopo."
+    },
+    {
+      "id": "08-10",
+      "tema": "Decisioni e risoluzione dei problemi",
+      "canale": "dialogo_generale",
+      "titolo": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+      "anno": 2010,
+      "tipo": "Meta-analisi di 50 esperimenti",
+      "url": "https://doi.org/10.1086/651235",
+      "evidenza": "Il sovraccarico da troppe opzioni non emerse come effetto medio generale; i risultati cambiarono molto tra studi.",
+      "limite": "Non dice che le opzioni non possano mai sopraffare né prescrive un numero ottimale.",
+      "uso": "Se la scelta ti blocca, prova per prima cosa a definire due requisiti e filtra; non togliere opzioni utili solo per avere una lista corta."
+    }
+  ]
+}
