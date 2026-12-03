@@ -825,7 +825,7 @@ body:has(#userProfile:not(.hidden)) .account-trigger::before{content:"";display:
   if(!postDetail.open||postDetail.classList.contains('profile-detail-closing'))return;
   if(detailReducedMotion.matches){postDetail.close();return}
   postDetail.classList.add('profile-detail-closing');
-  detailCloseTimer=setTimeout(()=>{if(postDetail.open)postDetail.close()},385);
+  detailCloseTimer=setTimeout(()=>{if(postDetail.open)postDetail.close()},425);
  }
  closeDetail.onclick=requestClosePostDetail;
  postDetail.addEventListener('cancel',e=>{e.preventDefault();requestClosePostDetail()});
@@ -921,19 +921,19 @@ body:has(#profilePostDetail[open]){overflow:hidden}
 #profilePostDetail .profile-detail-scroll{min-height:0;overflow:auto;overscroll-behavior:contain}
 #profilePostDetail .profile-detail-scroll img{display:block;width:100%;height:auto;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);object-fit:contain;background:var(--surface2)}
 #profilePostDetail .profile-detail-scroll p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;margin:0;padding:15px 16px}
-#profilePostDetail[open]{transform-origin:50% 56%;animation:profile-detail-in 560ms cubic-bezier(.18,.66,.24,1) both}
+#profilePostDetail[open]{transform-origin:50% 56%;animation:profile-detail-in 620ms cubic-bezier(.18,.66,.24,1) both}
 #profilePostDetail[open] .profile-detail-header{position:relative}
 #profilePostDetail[open] .profile-detail-header::after{content:"";position:absolute;inset:auto 11% -1px;height:2px;pointer-events:none;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent) 78%,#a7c7ff),transparent);animation:profile-detail-halo 960ms cubic-bezier(.22,.62,.25,1) both}
-#profilePostDetail[open]::backdrop{animation:profile-detail-backdrop-in 430ms ease-out both}
-#profilePostDetail[open].profile-detail-closing{animation:profile-detail-out 295ms cubic-bezier(.38,0,.7,.42) both}
+#profilePostDetail[open]::backdrop{animation:profile-detail-backdrop-in 470ms ease-out both}
+#profilePostDetail[open].profile-detail-closing{animation:profile-detail-out 335ms cubic-bezier(.38,0,.7,.42) both}
 #profilePostDetail[open].profile-detail-closing .profile-detail-header::after{display:none}
-#profilePostDetail[open].profile-detail-closing::backdrop{animation:profile-detail-backdrop-out 295ms ease-in both}
+#profilePostDetail[open].profile-detail-closing::backdrop{animation:profile-detail-backdrop-out 335ms ease-in both}
 @keyframes profile-detail-in{from{opacity:0;transform:translateY(13px) scale(.968);box-shadow:0 0 0 transparent}28%{opacity:.79;box-shadow:0 0 49px color-mix(in srgb,var(--accent) 30%,transparent)}56%{opacity:1}to{opacity:1;transform:none;box-shadow:0 14px 44px rgba(8,12,22,.24)}}
 @keyframes profile-detail-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(8px) scale(.977)}}
 @keyframes profile-detail-halo{from{opacity:0;transform:scaleX(.13)}21%{opacity:.86}59%{opacity:.55}to{opacity:0;transform:scaleX(1)}}
 @keyframes profile-detail-backdrop-in{from{opacity:0}to{opacity:1}}
 @keyframes profile-detail-backdrop-out{from{opacity:1}to{opacity:0}}
-#profilePostDetail[open] .profile-detail-scroll{animation:profile-detail-content-in 570ms cubic-bezier(.25,.55,.3,1) 65ms both}
+#profilePostDetail[open] .profile-detail-scroll{animation:profile-detail-content-in 630ms cubic-bezier(.25,.55,.3,1) 65ms both}
 #profilePostDetail[open].profile-detail-closing .profile-detail-scroll{animation:none}
 @keyframes profile-detail-content-in{from{opacity:.1}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){#profilePostDetail[open],#profilePostDetail[open]::backdrop,#profilePostDetail[open] .profile-detail-header::after,#profilePostDetail[open] .profile-detail-scroll{animation:none!important}}
