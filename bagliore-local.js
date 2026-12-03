@@ -34,7 +34,6 @@
   if(/^(?:no )?(?:non hai capito|non capisci|rispondi fuori tema|non c entra|non c entri|basta domande)\b/.test(t))return 'Hai ragione: mi fermo, senza cambiare discorso. Se vuoi riprendere, dimmi qual è il punto che ho frainteso.';
   if(/\b(?:non voglio consigli|voglio solo sfogarmi|(?:voglio che (?:tu )?mi ascolti)|(?:mi |ti )?basta ascoltarmi)\b/.test(t))return 'Ti ascolto. Non serve cercare subito una soluzione.';
   if(/^(?:ok|okay|va bene|perfetto|grazie(?: mille)?|ottimo|grande|capito|d accordo)$/.test(t))return /grazie/.test(t)?'Figurati.':'Va bene.';
-  if(/^(ciao|ehi|hey|buongiorno|buonasera|salve)$/.test(t))return 'Ciao. Dimmi pure cosa hai in mente.';
   if(/^(?:si|esatto|si esatto|no|non proprio)(?: grazie)?$/.test(t)){
    if(/^(?:no|non proprio)/.test(t))return 'Va bene, non insisto.';
    if(turn?.assistant.includes('passo da dieci minuti'))return 'Scegli una cosa che puoi iniziare e lasciare in ordine in dieci minuti. Parti da quella, senza dover finire tutto.';
@@ -44,6 +43,18 @@
   const casual=new RegExp('^(?:'+greeting+'(?: )?){1,3}(?:come va|come stai|tutto bene|che si dice|come butta)?$');
   if(casual.test(t)||/^(?:come va|come stai|tutto bene|che si dice|come butta)$/.test(t))return 'Ciao! Come va oggi?';
   if(/^(?:ci sta|ci puo stare|mi sa di si|va bene dai|dai ok|ok dai|va beh|vabbe|amen|a posto|apposto)$/.test(t))return 'Ci sta.';
+  const checkin=turn&&/\b(?:come va|come stai|come ti senti|come butta)\b/.test(turn.assistant);
+  const courtesy='(?:(?:tutto|sto|va|oggi|direi|dai|mah) )*';
+  const tail='(?: dai| comunque| oggi| insomma| per ora)*(?: grazie)?(?: e tu| e a te| tu come stai| e tu come stai)?';
+  const exchange=t.replace(/^(?:beh|be|boh|bo) /,'');
+  const positiveCheck=new RegExp('^'+courtesy+'(?:benissimo|benone|molto bene|abbastanza bene|bene|alla grande|tutto a posto|tutto ok)'+tail+'$');
+  const negativeCheck=new RegExp('^'+courtesy+'(?:molto male|malissimo|male|non bene|non benissimo|non troppo bene|non tanto bene|non va tanto bene|una schifezza|da schifo)'+tail+'$');
+  const neutralCheck=new RegExp('^'+courtesy+'(?:cosi cosi|si tira avanti|non c e male|niente male|non mi lamento|potrebbe andare meglio|me la cavo|si va avanti|una giornata normale)'+tail+'$');
+  const asksBack=/\b(?:e tu|e a te|tu come stai)\b/.test(exchange);
+  if(positiveCheck.test(exchange))return asksBack?'Mi fa piacere che tu stia bene! Io ci sono.':'Mi fa piacere!'+(checkin?' È successo qualcosa di bello oggi?':'');
+  if(negativeCheck.test(exchange))return 'Mi spiace. Ti va di raccontarmi cosa non è andato?';
+  if(neutralCheck.test(exchange))return checkin?'Capito. C’è qualcosa in particolare che ti è rimasto della giornata?':'Capito, una giornata così così.';
+  if(checkin&&/^(?:e tu|e a te|tu come stai|tu come va)$/.test(exchange))return 'Io ci sono, grazie! E tu come stai?';
   if(/^(?:bella grazie|grazie zio|grazie davvero|grande grazie|grazie fra|grazie fratello)$/.test(t))return 'Figurati!';
   if(/^(?:e )?(?:infatti|figurati|appunto|gia|esattamente|proprio cosi)$/.test(t))return 'Capito.';
   if(/^(?:ho fatto|fatto|ci sono riuscito|ci sono riuscita|alla fine l ho fatto)$/.test(t))return turn?'Com’è andata?':'Com’è andata? Se vuoi, dimmi cosa hai fatto.';
