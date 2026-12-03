@@ -1,0 +1,173 @@
+{
+  "schema": "human-os/ragnatela-segnali-v1",
+  "uso": "progettazione, nessun punteggio o confronto automatico",
+  "assi": [
+    {
+      "id": "determinazione",
+      "asse": "Determinazione",
+      "segnale_nel_diario": "Passi verso un impegno scelto, fra le occasioni registrate",
+      "domanda_di_riflessione": "Hai fatto il prossimo passo anche se era scomodo?",
+      "fonti_analoghe": "ipip|sses",
+      "da_non_inferire": "Il tempo libero o l’accesso alle risorse non misurano la volontà.",
+      "fonti": [
+        "ipip",
+        "sses"
+      ]
+    },
+    {
+      "id": "resilienza",
+      "asse": "Resilienza",
+      "segnale_nel_diario": "Ripresa dopo una battuta d’arresto annotata, anche cambiando strategia",
+      "domanda_di_riflessione": "Dopo l’imprevisto, cosa hai ripreso o adattato?",
+      "fonti_analoghe": "",
+      "da_non_inferire": "Non è un giudizio su traumi, salute o tempi di recupero.",
+      "fonti": []
+    },
+    {
+      "id": "creativita",
+      "asse": "Creatività",
+      "segnale_nel_diario": "Una soluzione nuova per la persona o due alternative tentate",
+      "domanda_di_riflessione": "Hai provato un modo diverso dal solito?",
+      "fonti_analoghe": "piaac|ipip",
+      "da_non_inferire": "Non conta la quantità di idee né il loro valore artistico.",
+      "fonti": [
+        "piaac",
+        "ipip"
+      ]
+    },
+    {
+      "id": "autocritica",
+      "asse": "Autocritica",
+      "segnale_nel_diario": "Revisione di una scelta alla luce di un fatto o di un feedback",
+      "domanda_di_riflessione": "Dopo il feedback, quale idea hai rivisto?",
+      "fonti_analoghe": "ipip",
+      "da_non_inferire": "Autocritica non equivale a criticarsi o incolparsi.",
+      "fonti": [
+        "ipip"
+      ]
+    },
+    {
+      "id": "empatia",
+      "asse": "Empatia",
+      "segnale_nel_diario": "Una situazione in cui si è ascoltato e verificato il punto di vista altrui",
+      "domanda_di_riflessione": "Hai chiesto all’altra persona se avevi capito come la vedeva?",
+      "fonti_analoghe": "piaac|sses",
+      "da_non_inferire": "Non dedurre le emozioni di terzi o valutare la moralità.",
+      "fonti": [
+        "piaac",
+        "sses"
+      ]
+    },
+    {
+      "id": "rispetto",
+      "asse": "Rispetto degli altri",
+      "segnale_nel_diario": "Episodi in cui si è rispettato un limite esplicito, anche nel disaccordo",
+      "domanda_di_riflessione": "Come hai reagito a un limite o a un no?",
+      "fonti_analoghe": "piaac|ipip",
+      "da_non_inferire": "Il numero di incontri non misura il rispetto.",
+      "fonti": [
+        "piaac",
+        "ipip"
+      ]
+    },
+    {
+      "id": "competizione",
+      "asse": "Spirito competitivo",
+      "segnale_nel_diario": "Motivazione esplicitata durante una sfida: crescita personale, confronto o altro",
+      "domanda_di_riflessione": "In quella sfida cosa contava per te?",
+      "fonti_analoghe": "mcoi",
+      "da_non_inferire": "Descrivere la motivazione senza graduatoria o punteggio alto = meglio.",
+      "fonti": [
+        "mcoi"
+      ]
+    },
+    {
+      "id": "osservazione",
+      "asse": "Capacità di osservazione",
+      "segnale_nel_diario": "Un dettaglio verificato che ha cambiato l’interpretazione o la scelta",
+      "domanda_di_riflessione": "Quale dettaglio hai notato e cosa hai controllato?",
+      "fonti_analoghe": "ipip",
+      "da_non_inferire": "L’item sulla precisione è solo un riferimento parziale.",
+      "fonti": [
+        "ipip"
+      ]
+    },
+    {
+      "id": "intelligenza_pratica",
+      "asse": "Intelligenza pratica",
+      "segnale_nel_diario": "Problema concreto affrontato provando e verificando un’alternativa",
+      "domanda_di_riflessione": "Come hai verificato se la soluzione funzionava?",
+      "fonti_analoghe": "piaac",
+      "da_non_inferire": "Non attribuire un QI né trasferire il punteggio del test OCSE.",
+      "fonti": [
+        "piaac"
+      ]
+    },
+    {
+      "id": "stress",
+      "asse": "Gestione dello stress",
+      "segnale_nel_diario": "Strategia scelta durante una situazione impegnativa e riscontro personale",
+      "domanda_di_riflessione": "In quel momento cosa hai fatto e ti è servito?",
+      "fonti_analoghe": "sses|piaac",
+      "da_non_inferire": "Stress basso non significa buona gestione; non fare diagnosi.",
+      "fonti": [
+        "sses",
+        "piaac"
+      ]
+    },
+    {
+      "id": "disciplina",
+      "asse": "Disciplina e costanza",
+      "segnale_nel_diario": "Azioni completate fra gli impegni scelti e effettivamente pianificati",
+      "domanda_di_riflessione": "Quali impegni ragionevoli sei riuscito a ripetere?",
+      "fonti_analoghe": "piaac|ipip",
+      "da_non_inferire": "Riposo deciso e giorni mancanti non sono fallimenti.",
+      "fonti": [
+        "piaac",
+        "ipip"
+      ]
+    },
+    {
+      "id": "pazienza",
+      "asse": "Pazienza",
+      "segnale_nel_diario": "Situazioni in cui si è atteso o rinviato una reazione per scelta",
+      "domanda_di_riflessione": "Hai aspettato prima di decidere? Perché?",
+      "fonti_analoghe": "piaac",
+      "da_non_inferire": "Preferire una ricompensa futura non misura tutta la pazienza.",
+      "fonti": [
+        "piaac"
+      ]
+    },
+    {
+      "id": "diplomazia",
+      "asse": "Diplomazia",
+      "segnale_nel_diario": "Un disaccordo in cui si sono chiariti punti comuni o confini",
+      "domanda_di_riflessione": "Come hai spiegato il tuo punto e ascoltato l’altro?",
+      "fonti_analoghe": "ipip",
+      "da_non_inferire": "Evitare discussioni non dimostra abilità diplomatica.",
+      "fonti": [
+        "ipip"
+      ]
+    },
+    {
+      "id": "energie",
+      "asse": "Gestione delle energie",
+      "segnale_nel_diario": "Check-in accoppiati per fascia oraria e giornata; recupero annotato",
+      "domanda_di_riflessione": "Quando hai più energia, e cosa ricordi del contesto?",
+      "fonti_analoghe": "",
+      "da_non_inferire": "Per il trend contare date distinte; non attribuire cause.",
+      "fonti": []
+    },
+    {
+      "id": "consapevolezza",
+      "asse": "Consapevolezza personale",
+      "segnale_nel_diario": "Una propria ipotesi o uno schema osservato e poi confermato o corretto",
+      "domanda_di_riflessione": "Che cosa pensavi di te e cosa ti ha fatto cambiare idea?",
+      "fonti_analoghe": "sapa",
+      "da_non_inferire": "Introspezione e consapevolezza non sono sinonimi; niente percentile personale.",
+      "fonti": [
+        "sapa"
+      ]
+    }
+  ]
+}

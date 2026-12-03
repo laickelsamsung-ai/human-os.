@@ -1,0 +1,199 @@
+{
+  "schema": "human-os/catalogo-fonti-v1",
+  "verificato_il": "2026-12-03",
+  "tipo": "fonti_e_aggregati_reali",
+  "fonti": [
+    {
+      "id": "piaac",
+      "ente": "OCSE",
+      "titolo": "Survey of Adult Skills 2023: PIAAC, secondo ciclo",
+      "url": "https://www.oecd.org/en/data/datasets/piaac-2nd-cycle-database.html",
+      "popolazione": "In Italia, persone 16–65 anni",
+      "misura": "Risoluzione adattiva di problemi e questionario BFI-2-S: tratti e sfaccettature",
+      "accesso": "File per uso pubblico e documentazione; verificare condizioni prima di redistribuire",
+      "uso": "ricerca_metodologica",
+      "limiti": "Le misure OCSE non sono la ragnatela HUMAN OS. Non usare medie o percentili come voti; i punteggi Big Five derivati sono standardizzati all’interno dei Paesi.",
+      "verificata_il": "2026-12-03",
+      "metodo_url": "https://www.oecd.org/en/publications/survey-of-adult-skills-2023_3639d1e2-en/full-report/the-background-questionnaire-of-the-2023-survey-of-adult-skills_c1167d58.html"
+    },
+    {
+      "id": "ipip",
+      "ente": "Oregon Research Institute / progetto IPIP",
+      "titolo": "IPIP-VIA-R: repertorio di item",
+      "url": "https://ipip.ori.org/IPIP-VIA-R_Table.html",
+      "popolazione": "Non è un’indagine rappresentativa",
+      "misura": "Item su perseveranza, originalità, apertura al feedback, autoregolazione e abilità sociali",
+      "accesso": "Item in pubblico dominio secondo IPIP; nessuna norma qui allegata",
+      "uso": "progettare_domande",
+      "limiti": "Una traduzione o una domanda ispirata non eredita automaticamente la validazione della scala.",
+      "verificata_il": "2026-12-03",
+      "metodo_url": "https://ipip.ori.org/"
+    },
+    {
+      "id": "sapa",
+      "ente": "SAPA Project / Harvard Dataverse",
+      "titolo": "SAPA Personality Survey 2014–2015",
+      "url": "https://doi.org/10.7910/DVN/GU70EV",
+      "popolazione": "54.855 partecipanti web auto-selezionati",
+      "misura": "Item di personalità e chiavi di calcolo; faccetta di introspezione descritta nel progetto",
+      "accesso": "CC0 indicato nel record; consultare i metadati",
+      "uso": "ricerca_metodologica",
+      "limiti": "Campione non rappresentativo degli italiani e quesiti distribuiti a sottoinsiemi dei partecipanti; non interpretare i mancanti come zero.",
+      "verificata_il": "2026-12-03",
+      "metodo_url": "https://www.sapa-project.org/research/SPI/"
+    },
+    {
+      "id": "sses",
+      "ente": "OCSE",
+      "titolo": "Survey on Social and Emotional Skills 2023",
+      "url": "https://www.oecd.org/en/publications/social-and-emotional-skills-for-better-lives_35ca7b7c-en.html",
+      "popolazione": "Studenti di 15 anni; dove previsto, anche di 10",
+      "misura": "Persistenza, empatia, creatività, resistenza allo stress e altre abilità",
+      "accesso": "Risultati pubblici; accesso ai microdati tramite richiesta",
+      "uso": "ricerca_metodologica",
+      "limiti": "Non è un riferimento per adulti; non copiare questionari riservati.",
+      "verificata_il": "2026-12-03",
+      "metodo_url": "https://www.oecd.org/en/data/datasets/SSES-Round-2-Database.html"
+    },
+    {
+      "id": "istat",
+      "ente": "Istat",
+      "titolo": "Soddisfazione dei cittadini per le condizioni di vita, 2025",
+      "url": "https://www.istat.it/comunicato-stampa/soddisfazione-dei-cittadini-anno-2025/",
+      "popolazione": "Italia, persone da 14 anni",
+      "misura": "Soddisfazione per la vita nel complesso, distribuzione aggregata 0–10",
+      "accesso": "Tabelle e rapporto pubblici",
+      "uso": "scheda_di_contesto",
+      "limiti": "Soddisfazione complessiva non equivale alla soddisfazione di un singolo check-in.",
+      "verificata_il": "2026-12-03"
+    },
+    {
+      "id": "openesm",
+      "ente": "Autori openESM",
+      "titolo": "openESM: raccolta armonizzata di studi con rilevazioni ripetute",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375734/",
+      "popolazione": "Campioni e protocolli diversi a seconda dello studio",
+      "misura": "Stress ed emozioni rilevati più volte al giorno in alcuni studi: utile per progettare check-in e finestre",
+      "accesso": "Licenze e accesso specifici dello studio; l’esempio Sicorello è CC BY-NC 4.0",
+      "uso": "ricerca_metodologica",
+      "limiti": "Nessuna riga redistribuita. L’esempio non commerciale non è da incorporare nell’app commerciale; non è una norma italiana.",
+      "verificata_il": "2026-12-03",
+      "metodo_url": "https://openesmdata.org/datasets/0073_sicorello/"
+    },
+    {
+      "id": "mcoi",
+      "ente": "Orosz e colleghi",
+      "titolo": "Misura multidimensionale degli orientamenti competitivi",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5972296/",
+      "popolazione": "Campioni di validazione dello studio",
+      "misura": "Orientamenti diversi alla competizione: crescita, ipercompetizione, evitamento, disinteresse",
+      "accesso": "Articolo originale consultabile",
+      "uso": "ricerca_metodologica",
+      "limiti": "Non ordinare le persone da peggiori a migliori in base a quanto competono.",
+      "verificata_il": "2026-12-03"
+    },
+    {
+      "id": "iss_alcol",
+      "ente": "ISS / EpiCentro",
+      "titolo": "PASSI: consumo di alcol",
+      "url": "https://www.epicentro.iss.it/passi/dati/alcol",
+      "popolazione": "Italia, popolazione adulta sorvegliata 18–69 anni",
+      "misura": "Indicatori pubblici sui consumi dichiarati, con finestre esplicite; almeno un’unità alcolica negli ultimi 30 giorni per l’indicatore base",
+      "accesso": "Risultati aggregati pubblici",
+      "uso": "lettura_editoriale_facoltativa",
+      "limiti": "Un indicatore di popolazione non è una soglia personale, un consiglio sanitario o un premio.",
+      "verificata_il": "2026-12-03"
+    },
+    {
+      "id": "iss_tabacco",
+      "ente": "ISS / PASSI",
+      "titolo": "PASSI: uso di sigarette e dispositivi elettronici, 2023–2024",
+      "url": "https://www.epicentro.iss.it/ben/2026/2/tabacco-nicotina-passi",
+      "popolazione": "Italia, adulti 18–69 anni nelle regioni partecipanti",
+      "misura": "Prevalenza autoriferita; distinzioni fra sigarette e dispositivi",
+      "accesso": "Articolo e tabelle aggregati pubblici",
+      "uso": "lettura_editoriale_facoltativa",
+      "limiti": "Non comparare il numero di sigarette di un utente con la percentuale di persone che fumano.",
+      "verificata_il": "2026-12-03"
+    },
+    {
+      "id": "euda",
+      "ente": "Agenzia UE sulle droghe (EUDA)",
+      "titolo": "European Drug Report 2026, tabella 5a",
+      "url": "https://www.euda.europa.eu/publications/european-drug-report/2026/annex-tables_en",
+      "popolazione": "Indagini nazionali; per l’Italia, adulti 18–64 e 18–34 nelle rispettive colonne",
+      "misura": "Prevalenza del consumo di cannabis; riportare finestra, anno e fascia della colonna scelta",
+      "accesso": "Tabelle pubbliche aggregate",
+      "uso": "lettura_editoriale_facoltativa",
+      "limiti": "Prevalenza non significa quantità, dipendenza o soglia di sicurezza. Non usare la sezione studenti per confronti adulti.",
+      "verificata_il": "2026-12-03"
+    },
+    {
+      "id": "natsal",
+      "ente": "Natsal / UK Data Service",
+      "titolo": "National Surveys of Sexual Attitudes and Lifestyles: archivio",
+      "url": "https://www.natsal.ac.uk/researchers/access-the-data/",
+      "popolazione": "Gran Bretagna; fascia e anno vanno verificati nella specifica pubblicazione",
+      "misura": "Questionari e studi su comportamenti e vissuti sessuali, secondo l’edizione",
+      "accesso": "Archivio a uso sicuro; i dataset didattici della terza edizione sono un sottoinsieme",
+      "uso": "lettura_editoriale_facoltativa",
+      "limiti": "Nessun microdato intimo scaricato o incluso. Non ricavare una frequenza ideale o una media applicabile a un adulto in Italia.",
+      "verificata_il": "2026-12-03"
+    }
+  ],
+  "schede_aggregate": [
+    {
+      "id": "soddisfazione_vita_it_2025",
+      "fonte": "istat",
+      "periodo": "2025",
+      "territorio": "Italia",
+      "popolazione": "Persone di 14 anni e più",
+      "metrica": "Distribuzione della soddisfazione per la vita nel complesso",
+      "unita": "percentuale",
+      "dati": [
+        {
+          "categoria": "8–10 su 10",
+          "valore": 47.6
+        },
+        {
+          "categoria": "6–7 su 10",
+          "valore": 38.9
+        },
+        {
+          "categoria": "0–5 su 10",
+          "valore": 12.0
+        },
+        {
+          "categoria": "non risponde",
+          "valore": 1.5
+        }
+      ],
+      "riferimento": "Sezione Torna a crescere il livello di soddisfazione per la vita",
+      "consentito": "scheda informativa separata, non target né confronto per singola giornata"
+    },
+    {
+      "id": "fumo_passi_it_2023_24",
+      "fonte": "iss_tabacco",
+      "periodo": "2023–2024",
+      "territorio": "Italia, Regioni partecipanti a PASSI",
+      "popolazione": "Adulti 18–69 anni",
+      "metrica": "Prevalenza complessiva stimata di fumatori",
+      "unita": "percentuale",
+      "dati": [
+        {
+          "categoria": "fumatori",
+          "valore": 24.0
+        }
+      ],
+      "n_informazioni_disponibili_tabacco_nicotina": 69106,
+      "riferimento": "Risultati; tabella 1",
+      "consentito": "solo scheda informativa facoltativa, mai punteggio o confronto personale"
+    }
+  ],
+  "ragnatela_norme_disponibili": false,
+  "integrazione": [
+    "Non spedire microdati nell’app.",
+    "Mostrare fonte, unità, popolazione, periodo e limiti con ogni dato.",
+    "Non combinare punteggi disomogenei."
+  ]
+}
