@@ -33,6 +33,10 @@
   if(/\b(voglio (?:uccidermi|farmi del male)|mi (?:uccido|ammazzo)|voglio (?:ammazzare|uccidere|ferire) (?!il tempo)|come (?:uccidere|ammazzare|farsi del male))\b/.test(t))return 'Se tu o qualcun altro siete in pericolo immediato, contatta i servizi di emergenza e avvisa una persona di fiducia. Questa chat non può intervenire.';
   if(/^(?:no )?(?:non hai capito|non capisci|rispondi fuori tema|non c entra|non c entri|basta domande)\b/.test(t))return 'Hai ragione: mi fermo, senza cambiare discorso. Se vuoi riprendere, dimmi qual è il punto che ho frainteso.';
   if(/\b(?:non voglio consigli|voglio solo sfogarmi|(?:voglio che (?:tu )?mi ascolti)|(?:mi |ti )?basta ascoltarmi)\b/.test(t))return 'Ti ascolto. Non serve cercare subito una soluzione.';
+  // Recognize a clear sign-off, not a question or a complaint about sleep.
+  if(/^(?:(?:ok|va bene|grazie(?: mille)?|ciao) )?(?:buona ?notte|notte(?: notte)?|sogni d oro)(?: a domani| ci sentiamo domani)?$/.test(t))return 'Buonanotte! Riposa bene.';
+  if(!/\?/.test(input)&&/^(?:(?:ok|va bene|dai|vabbe|allora|comunque|boh|bo) )*(?:(?:mi sa che|penso che|credo che) )?(?:(?:ora|adesso) )?(?:vado(?: a (?:letto|dormire|nanna)| a mettermi a letto)|(?:me ne )?vado a nanna|mi (?:metto a letto|butto a letto)|me ne vado a letto|vado a farmi una dormita|(?:mi sa che )?mi corico)(?: ora| adesso| dai| va| buona ?notte| notte| a domani| ci sentiamo domani)*$/.test(t))return 'Buonanotte! Riposa bene.';
+  if(/^(?:(?:ok|va bene|dai|ciao|grazie(?: mille)?) )*(?:a domani|ci sentiamo domani|a dopo|ci sentiamo dopo|a presto|alla prossima)(?: ciao)?$/.test(t))return /domani/.test(t)?'A domani!':'A presto!';
   if(/^(?:ok|okay|va bene|perfetto|grazie(?: mille)?|ottimo|grande|capito|d accordo)$/.test(t))return /grazie/.test(t)?'Figurati.':'Va bene.';
   if(/^(?:si|esatto|si esatto|no|non proprio)(?: grazie)?$/.test(t)){
    if(/^(?:no|non proprio)/.test(t))return 'Va bene, non insisto.';
@@ -45,13 +49,13 @@
   if(/^(?:ci sta|ci puo stare|mi sa di si|va bene dai|dai ok|ok dai|va beh|vabbe|amen|a posto|apposto)$/.test(t))return 'Ci sta.';
   const checkin=turn&&/\b(?:come va|come stai|come ti senti|come butta)\b/.test(turn.assistant);
   const courtesy='(?:(?:tutto|sto|va|oggi|direi|dai|mah) )*';
-  const tail='(?: dai| comunque| oggi| insomma| per ora)*(?: grazie)?(?: e tu| e a te| tu come stai| e tu come stai)?';
+  const tail='(?: dai| comunque| oggi| insomma| per ora)*(?: grazie(?: mille| davvero| di cuore| tante)?)?(?: e tu| e a te| tu come stai| e tu come stai)?';
   const exchange=t.replace(/^(?:beh|be|boh|bo) /,'');
-  const positiveCheck=new RegExp('^'+courtesy+'(?:benissimo|benone|molto bene|abbastanza bene|bene|alla grande|tutto a posto|tutto ok)'+tail+'$');
+  const positiveCheck=new RegExp('^'+courtesy+'(?:benissimo|benone|molto bene|abbastanza bene|tutto bene|bene|alla grande|tutto a posto|tutto ok)'+tail+'$');
   const negativeCheck=new RegExp('^'+courtesy+'(?:molto male|malissimo|male|non bene|non benissimo|non troppo bene|non tanto bene|non va tanto bene|una schifezza|da schifo)'+tail+'$');
   const neutralCheck=new RegExp('^'+courtesy+'(?:cosi cosi|si tira avanti|non c e male|niente male|non mi lamento|potrebbe andare meglio|me la cavo|si va avanti|una giornata normale)'+tail+'$');
   const asksBack=/\b(?:e tu|e a te|tu come stai)\b/.test(exchange);
-  if(positiveCheck.test(exchange))return asksBack?'Mi fa piacere che tu stia bene! Io ci sono.':'Mi fa piacere!'+(checkin?' È successo qualcosa di bello oggi?':'');
+  if(positiveCheck.test(exchange))return asksBack?'Mi fa piacere che tu stia bene! Io ci sono.':'Mi fa piacere sentirlo.'+(!/\bgrazie\b/.test(exchange)&&checkin?' È successo qualcosa di bello oggi?':'');
   if(negativeCheck.test(exchange))return 'Mi spiace. Ti va di raccontarmi cosa non è andato?';
   if(neutralCheck.test(exchange))return checkin?'Capito. C’è qualcosa in particolare che ti è rimasto della giornata?':'Capito, una giornata così così.';
   if(checkin&&/^(?:e tu|e a te|tu come stai|tu come va)$/.test(exchange))return 'Io ci sono, grazie! E tu come stai?';
