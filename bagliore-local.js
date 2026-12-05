@@ -27,6 +27,29 @@
   practical:/\b(consigl\w*|idee pratiche|aiutami|cosa posso fare|che faccio|cosa faccio|da dove (?:inizio|parto)|come faccio|come inizio|dammi|mi dai|come posso|organizz\w*|secondo te)\b/
  };
  const has=(k,t)=>rules[k].test(t);
+ // Match stated events rather than treating a whole reply as a mood label.
+ function socialEvent(t){
+  if(/\b(?:non|mai|forse|vorrei|dovrei|domani|stasera|se|pensavo|avrei|pero|purtroppo)\b/.test(t))return '';
+  const person=/\b(?:amico|amica|amici|amiche|fratello|sorella|cugino|cugina|mamma|papa|famiglia|ragazzo|ragazza|parenti)\b/.test(t);
+  if(!person)return '';
+  if(/\b(?:sono (?:andat[oa]|stat[oa]) (?:a )?(?:mangiare|magiare|pranzo|cena)|ho (?:mangiato|pranzato|cenato)|siamo (?:andati|andate) a (?:mangiare|magiare|pranzo|cena)|(?:sono (?:andat[oa]|stat[oa])|siamo stat[ie]) a (?:bere|prendere) (?:un |una )?(?:caffe|aperitivo|birra))\b/.test(t))return 'meal';
+  if(/\b(?:ho (?:visto|incontrato|rivisto)|sono andat[oa] a trovare|ho fatto (?:un giro|una passeggiata)|sono uscit[oa])\b/.test(t))return 'visit';
+  return '';
+ }
+ function everydayReply(t,turn){
+  const best=t.match(/\bmiglior(?:e)? (amic[oa])\b/);
+  const event=socialEvent(t);
+  if(event==='meal')return best&&/\b(?:mangiare|magiare|pranzo|cena|mangiato|pranzato|cenato)\b/.test(t)?'Un pasto '+(best[1]==='amica'?'con la tua migliore amica':'col tuo migliore amico')+'. Com’è andata?':'Com’è andata in compagnia?';
+  if(event==='visit')return 'Com’è stato passare del tempo insieme?';
+  if(turn&&/^(?:(?:si|no|dai|eh) )?(?:(?:abbiamo|ci siamo) (?:parlato|riso|divertit[ie])(?: (?:un sacco|tanto|molto|un po|a lungo))?|(?:e stat[oa] |mi ha fatto )?(?:bene|bellissim[oa])|(?:e |mi )?(?:era|e stato) (?:da tanto|da un po)(?: che non ci vedevamo)?|non ci vedevamo da (?:un po|tanto|un sacco))$/.test(t)&&socialEvent(turn.user)&&/\b(?:com e (?:andata|stato)|come e (?:andata|stato))\b/.test(turn.assistant)){
+   if(/\briso\b/.test(t))return 'Avete riso insieme. C’è un momento che ti è rimasto?';
+   if(/\bparlato\b/.test(t))return 'Avete avuto tempo per parlare. C’è qualcosa che ti è rimasto di quella conversazione?';
+   if(/\b(?:non ci vedevamo|da tanto|da un po)\b/.test(t))return 'Era da un po’ che non vi vedevate. Com’è stato ritrovarvi?';
+   return 'Mi fa piacere che sia stato un bel momento insieme.';
+  }
+  return '';
+ }
+
  function reply(input,conversations=[],now=Date.now()){
   const t=normalize(input),turn=recentTurn(conversations,input,now);
   if(!t)return 'Non riesco a leggere il messaggio. Puoi riscriverlo?';
@@ -45,6 +68,7 @@
   }
   const greeting='(?:ciao|ehi|ehy|he+i|he+y|hei|hey|ei|oh|salve|buongiorno|buonasera|bella)';
   const casual=new RegExp('^(?:'+greeting+'(?: )?){1,3}(?:come va|come stai|tutto bene|che si dice|come butta)?$');
+  if(t==='tutto bene'&&!/\?/.test(input)&&turn&&/\b(?:come va|come stai|come ti senti|come butta)\b/.test(turn.assistant))return 'Mi fa piacere sentirlo.';
   if(casual.test(t)||/^(?:come va|come stai|tutto bene|che si dice|come butta)$/.test(t))return 'Ciao! Come va oggi?';
   if(/^(?:ci sta|ci puo stare|mi sa di si|va bene dai|dai ok|ok dai|va beh|vabbe|amen|a posto|apposto)$/.test(t))return 'Ci sta.';
   const checkin=turn&&/\b(?:come va|come stai|come ti senti|come butta)\b/.test(turn.assistant);
@@ -116,6 +140,8 @@
   if(positive&&projectName)return 'È bello che ci sia qualcosa di positivo con '+projectName+'. Che cosa è andato meglio di quanto ti aspettassi?';
   if(positive&&!/\b(non sono|non mi sento)\b/.test(t))return 'Sono contento che sia andata bene. C’è un momento preciso che vorresti ricordare?';
   if(projectName)return 'Rimaniamo su '+projectName+'. Mi aiuti a capire se vuoi raccontarmi com’è andata o ragionare sulla prossima cosa da fare?';
+  const everyday=everydayReply(t,turn);
+  if(everyday)return everyday;
   return 'Non sono sicuro di aver letto bene il punto. Se ti va, dimmi cosa conta di più di quello che hai appena scritto.';
  }
  if(typeof module!=='undefined'&&module.exports)module.exports={reply};
